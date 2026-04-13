@@ -4,7 +4,7 @@
         <title>旺财狗</title>
         <link>https://wcg.ymette.com/</link>
         <description>旺财狗是一款多功能跨平台的智能返利发单机器人管理系统，它能对接数十种机器人，能轻松管理社群，做到消息群发 佣金转链 私域管理等</description>
-        <lastBuildDate>Tue, 20 Jan 2026 08:59:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 13 Apr 2026 12:53:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -17,7 +17,7 @@
         <item>
             <title><![CDATA[APP搭建教程]]></title>
             <link>https://wcg.ymette.com/app/</link>
-            <guid>https://wcg.ymette.com/app/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/app/</guid>
             <pubDate>Mon, 06 Jan 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="app部署教程" tabindex="-1">APP部署教程 <a class="header-anchor" href="#app部署教程" aria-label="Permalink to &quot;APP部署教程&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -133,7 +133,7 @@
         <item>
             <title><![CDATA[关于授权]]></title>
             <link>https://wcg.ymette.com/authorise/</link>
-            <guid>https://wcg.ymette.com/authorise/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/authorise/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<div class="tip custom-block"><p class="custom-block-title">TIP</p>
 <p>旺财狗并没有在程序纷发方面做区分，所有的功能都是在账号权限上做限制。
@@ -483,9 +483,179 @@
 ]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[【荐】ClawBot(虾虎鱼)微信官方机器人]]></title>
+            <link>https://wcg.ymette.com/robot/plugin/clawbot/</link>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/clawbot/</guid>
+            <pubDate>Fri, 10 Apr 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h1 id="clawbot-虾虎鱼gobykit-安装和使用" tabindex="-1">ClawBot(虾虎鱼GobyKit)安装和使用 <a class="header-anchor" href="#clawbot-虾虎鱼gobykit-安装和使用" aria-label="Permalink to &quot;ClawBot(虾虎鱼GobyKit)安装和使用&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
+<br>
+本框架为微信官方机器人实现，目前只能私聊，不能群聊，是只做返利的必备工具。
+<br>
+微信官方出品，不封号，稳定可靠，资源占用超低，多种部署方式。
+<br>
+有windows版本的（网盘下载）， 有docker版本的，自己根据自己的情况选择版本，用法都一模一样。
+<br>
+关于效果，可以去公众号“旺财发单”的菜单栏，“我的”-“clawbot演示”即可试用。</p>
+</div>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p><strong><font color="red">目前只能私聊使用，也可以分享好友使用，不能拉到群里，纯做转链返利的强烈推荐！</font></strong></p>
+<p>本机器人框架也叫虾虎鱼bot框架，英文名字叫GobyKitBot</p>
+</div>
+<h2 id="_1-程序部署-二选一" tabindex="-1">1 程序部署 (二选一) <a class="header-anchor" href="#_1-程序部署-二选一" aria-label="Permalink to &quot;1 程序部署 (二选一)&quot;">&ZeroWidthSpace;</a></h2>
+<h3 id="windows或docker容器部署。" tabindex="-1">Windows或Docker容器部署。 <a class="header-anchor" href="#windows或docker容器部署。" aria-label="Permalink to &quot;Windows或Docker容器部署。&quot;">&ZeroWidthSpace;</a></h3>
+<h4 id="_1-1-windows部署" tabindex="-1">1.1 Windows部署 <a class="header-anchor" href="#_1-1-windows部署" aria-label="Permalink to &quot;1.1 Windows部署&quot;">&ZeroWidthSpace;</a></h4>
+<p>Windows 环境部署访问旺财狗官方网盘下载对应的 Windows 压缩包（如：ClawBot_windows_amd64.rar）。解压后双击运行 GobyKit.UI.exe。</p>
+<p>浏览器打开本地管理界面：<a href="http://127.0.0.1:5000" target="_blank" rel="noreferrer">http://127.0.0.1:5000</a>。</p>
+<p><strong>访问管理地址IP+端口号5000访问</strong></p>
+<p>使用旺财狗的云账号登录ClawBot管理平台</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/1.png"  width="500" alt="">
+<h4 id="_1-2-docker部署" tabindex="-1">1.2 Docker部署 <a class="header-anchor" href="#_1-2-docker部署" aria-label="Permalink to &quot;1.2 Docker部署&quot;">&ZeroWidthSpace;</a></h4>
+<p>Docker 部署 (推荐)如果你使用 Linux 服务器或 NAS，建议使用 Docker 部署，更加稳定且易于管理。</p>
+<div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#拉取镜像</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> pull</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/clawbot:latest</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#创建目录</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/ClawBot</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#启动容器：</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -d</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --name</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> clawbot</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 5000:5000</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/ClawBot:/app/data</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/clawbot:latest</span></span></code></pre>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br></div></div><p>这时候查看docker的日志，如果没有异常提醒，就是正常运行了。</p>
+<p><strong>访问管理地址IP+端口号5000访问</strong></p>
+<p>使用旺财狗的云账号登录ClawBot管理平台</p>
+<h2 id="_2-插件的获取" tabindex="-1">2 插件的获取 <a class="header-anchor" href="#_2-插件的获取" aria-label="Permalink to &quot;2 插件的获取&quot;">&ZeroWidthSpace;</a></h2>
+<p>如何获取？=》旺财狗的“插件管理”-“插件市场”</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/2.png"  width="500" alt="">
+<h2 id="_3-插件的安装" tabindex="-1">3 插件的安装 <a class="header-anchor" href="#_3-插件的安装" aria-label="Permalink to &quot;3 插件的安装&quot;">&ZeroWidthSpace;</a></h2>
+<p>先点击购买，拥有该插件</p>
+<p>点击下载，就会自动下载并安装对应的插件了。</p>
+<p>回到旺财狗的插件列表中，找到添加的插件，点击“启用”。</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/3.png"  width="700" alt="">
+<h2 id="_4-clawbot基础配置" tabindex="-1">4 ClawBot基础配置 <a class="header-anchor" href="#_4-clawbot基础配置" aria-label="Permalink to &quot;4 ClawBot基础配置&quot;">&ZeroWidthSpace;</a></h2>
+<p>如下图：</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/4.png"   width="700" alt="">
+<p>打开ClawBot虾虎鱼后台，点击 系统设置 -&gt; 参数设置：自定义框架BotId：点击“随机生成”并拷贝记录。Api调用Token：自行设置一个 Token（如 123456）并拷贝。</p>
+<h2 id="_5-添加系统插件机器人对接" tabindex="-1">5 添加系统插件机器人对接 <a class="header-anchor" href="#_5-添加系统插件机器人对接" aria-label="Permalink to &quot;5 添加系统插件机器人对接&quot;">&ZeroWidthSpace;</a></h2>
+<p>经过以上操作，我们就可以去旺财狗管理后台页面=&gt;“聊天软件对接”添加插件模式的机器人了。</p>
+<p>点击新增微信机器人，添加如下配置：</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/5.png"  width="750" alt="">
+<p><strong><font color="red">注意：点击上方页面的生成回调地址，把生成的地址拷贝填入到Clawbot基础配置页面</font></strong></p>
+<p>根据自己的情形，自行选择回调模式，目前支持http和ws两种回调模式。啥也不懂就选http模式。</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/6.png"  width="750" alt="">
+<p>然后相互保存即可完成配置。</p>
+<h2 id="_6-发送指令测试" tabindex="-1">6 发送指令测试 <a class="header-anchor" href="#_6-发送指令测试" aria-label="Permalink to &quot;6 发送指令测试&quot;">&ZeroWidthSpace;</a></h2>
+<p>发个“time”指令到你的机器人小号测试下成果吧！如图：</p>
+<img class="VPImage" src="/images/robot/plugin/swift/7.png"  width="500" alt="">
+<div class="warning custom-block"><p class="custom-block-title">💬 概括总结</p>
+<p>1.2 搭建ClawBot机器人并运行起来
+<br>
+2.购买安装插件并启用
+<br>
+3.1 在Clawbot管理页面中简单的配置
+<br>
+3.2 扫码登录ClawBot
+<br>
+4.创建插件类型的机器人
+<br>
+5.配置Clawbot接口地址并生成消息接收地址（回调地址）
+<br>
+6.将生成的回调地址输入到机器人框架
+<br>
+7.完成对接，并发time指令测试
+<br>
+8.一般插件的说明中会有更详细的教程。</p>
+</div>
+]]></description>
+            <content:encoded><![CDATA[<h1 id="clawbot-虾虎鱼gobykit-安装和使用" tabindex="-1">ClawBot(虾虎鱼GobyKit)安装和使用 <a class="header-anchor" href="#clawbot-虾虎鱼gobykit-安装和使用" aria-label="Permalink to &quot;ClawBot(虾虎鱼GobyKit)安装和使用&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
+<br>
+本框架为微信官方机器人实现，目前只能私聊，不能群聊，是只做返利的必备工具。
+<br>
+微信官方出品，不封号，稳定可靠，资源占用超低，多种部署方式。
+<br>
+有windows版本的（网盘下载）， 有docker版本的，自己根据自己的情况选择版本，用法都一模一样。
+<br>
+关于效果，可以去公众号“旺财发单”的菜单栏，“我的”-“clawbot演示”即可试用。</p>
+</div>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p><strong><font color="red">目前只能私聊使用，也可以分享好友使用，不能拉到群里，纯做转链返利的强烈推荐！</font></strong></p>
+<p>本机器人框架也叫虾虎鱼bot框架，英文名字叫GobyKitBot</p>
+</div>
+<h2 id="_1-程序部署-二选一" tabindex="-1">1 程序部署 (二选一) <a class="header-anchor" href="#_1-程序部署-二选一" aria-label="Permalink to &quot;1 程序部署 (二选一)&quot;">&ZeroWidthSpace;</a></h2>
+<h3 id="windows或docker容器部署。" tabindex="-1">Windows或Docker容器部署。 <a class="header-anchor" href="#windows或docker容器部署。" aria-label="Permalink to &quot;Windows或Docker容器部署。&quot;">&ZeroWidthSpace;</a></h3>
+<h4 id="_1-1-windows部署" tabindex="-1">1.1 Windows部署 <a class="header-anchor" href="#_1-1-windows部署" aria-label="Permalink to &quot;1.1 Windows部署&quot;">&ZeroWidthSpace;</a></h4>
+<p>Windows 环境部署访问旺财狗官方网盘下载对应的 Windows 压缩包（如：ClawBot_windows_amd64.rar）。解压后双击运行 GobyKit.UI.exe。</p>
+<p>浏览器打开本地管理界面：<a href="http://127.0.0.1:5000" target="_blank" rel="noreferrer">http://127.0.0.1:5000</a>。</p>
+<p><strong>访问管理地址IP+端口号5000访问</strong></p>
+<p>使用旺财狗的云账号登录ClawBot管理平台</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/1.png"  width="500" alt="">
+<h4 id="_1-2-docker部署" tabindex="-1">1.2 Docker部署 <a class="header-anchor" href="#_1-2-docker部署" aria-label="Permalink to &quot;1.2 Docker部署&quot;">&ZeroWidthSpace;</a></h4>
+<p>Docker 部署 (推荐)如果你使用 Linux 服务器或 NAS，建议使用 Docker 部署，更加稳定且易于管理。</p>
+<div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#拉取镜像</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> pull</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/clawbot:latest</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#创建目录</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/ClawBot</span></span>
+<span class="line"></span>
+<span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#启动容器：</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -d</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --name</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> clawbot</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 5000:5000</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/ClawBot:/app/data</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/clawbot:latest</span></span></code></pre>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br></div></div><p>这时候查看docker的日志，如果没有异常提醒，就是正常运行了。</p>
+<p><strong>访问管理地址IP+端口号5000访问</strong></p>
+<p>使用旺财狗的云账号登录ClawBot管理平台</p>
+<h2 id="_2-插件的获取" tabindex="-1">2 插件的获取 <a class="header-anchor" href="#_2-插件的获取" aria-label="Permalink to &quot;2 插件的获取&quot;">&ZeroWidthSpace;</a></h2>
+<p>如何获取？=》旺财狗的“插件管理”-“插件市场”</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/2.png"  width="500" alt="">
+<h2 id="_3-插件的安装" tabindex="-1">3 插件的安装 <a class="header-anchor" href="#_3-插件的安装" aria-label="Permalink to &quot;3 插件的安装&quot;">&ZeroWidthSpace;</a></h2>
+<p>先点击购买，拥有该插件</p>
+<p>点击下载，就会自动下载并安装对应的插件了。</p>
+<p>回到旺财狗的插件列表中，找到添加的插件，点击“启用”。</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/3.png"  width="700" alt="">
+<h2 id="_4-clawbot基础配置" tabindex="-1">4 ClawBot基础配置 <a class="header-anchor" href="#_4-clawbot基础配置" aria-label="Permalink to &quot;4 ClawBot基础配置&quot;">&ZeroWidthSpace;</a></h2>
+<p>如下图：</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/4.png"   width="700" alt="">
+<p>打开ClawBot虾虎鱼后台，点击 系统设置 -&gt; 参数设置：自定义框架BotId：点击“随机生成”并拷贝记录。Api调用Token：自行设置一个 Token（如 123456）并拷贝。</p>
+<h2 id="_5-添加系统插件机器人对接" tabindex="-1">5 添加系统插件机器人对接 <a class="header-anchor" href="#_5-添加系统插件机器人对接" aria-label="Permalink to &quot;5 添加系统插件机器人对接&quot;">&ZeroWidthSpace;</a></h2>
+<p>经过以上操作，我们就可以去旺财狗管理后台页面=&gt;“聊天软件对接”添加插件模式的机器人了。</p>
+<p>点击新增微信机器人，添加如下配置：</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/5.png"  width="750" alt="">
+<p><strong><font color="red">注意：点击上方页面的生成回调地址，把生成的地址拷贝填入到Clawbot基础配置页面</font></strong></p>
+<p>根据自己的情形，自行选择回调模式，目前支持http和ws两种回调模式。啥也不懂就选http模式。</p>
+<img class="VPImage" src="/images/robot/plugin/clawbot/6.png"  width="750" alt="">
+<p>然后相互保存即可完成配置。</p>
+<h2 id="_6-发送指令测试" tabindex="-1">6 发送指令测试 <a class="header-anchor" href="#_6-发送指令测试" aria-label="Permalink to &quot;6 发送指令测试&quot;">&ZeroWidthSpace;</a></h2>
+<p>发个“time”指令到你的机器人小号测试下成果吧！如图：</p>
+<img class="VPImage" src="/images/robot/plugin/swift/7.png"  width="500" alt="">
+<div class="warning custom-block"><p class="custom-block-title">💬 概括总结</p>
+<p>1.2 搭建ClawBot机器人并运行起来
+<br>
+2.购买安装插件并启用
+<br>
+3.1 在Clawbot管理页面中简单的配置
+<br>
+3.2 扫码登录ClawBot
+<br>
+4.创建插件类型的机器人
+<br>
+5.配置Clawbot接口地址并生成消息接收地址（回调地址）
+<br>
+6.将生成的回调地址输入到机器人框架
+<br>
+7.完成对接，并发time指令测试
+<br>
+8.一般插件的说明中会有更详细的教程。</p>
+</div>
+]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[【荐】QiQiBot微信托管]]></title>
             <link>https://wcg.ymette.com/robot/plugin/qiqibot/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/qiqibot/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/qiqibot/</guid>
             <pubDate>Sat, 10 Jan 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="qiqibot托管微信安装和使用" tabindex="-1">QiQiBot托管微信安装和使用 <a class="header-anchor" href="#qiqibot托管微信安装和使用" aria-label="Permalink to &quot;QiQiBot托管微信安装和使用&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -518,11 +688,13 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  --restart</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> always</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_ROOT_PASSWORD=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">123456</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_DATABASE=wechat_mmtls</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
-<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 3307:3306</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_CHARSET=utf8mb4</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_COLLATION=utf8mb4_unicode_ci</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 3306:3306</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "$(</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">pwd</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">)/mysql_data:/var/lib/mysql"</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "$(</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">pwd</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">)/mysql_init:/docker-entrypoint-initdb.d"</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">  mysql:8.0</span></span></code></pre>
-<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br></div></div><p>通过本步骤我们就快速搭建起来一个用户名为root密码为123456的mysql数据库，后面配置需要用到该数据库。</p>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br></div></div><p>通过本步骤我们就快速搭建起来一个用户名为root密码为123456的mysql数据库，后面配置需要用到该数据库。</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"></span>
 <span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#再拉取qiqibot镜像</span></span>
 <span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> pull</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/qiqibot:latest</span></span></code></pre>
@@ -634,11 +806,13 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  --restart</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> always</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_ROOT_PASSWORD=</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">123456</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_DATABASE=wechat_mmtls</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
-<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 3307:3306</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_CHARSET=utf8mb4</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -e</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> MYSQL_COLLATION=utf8mb4_unicode_ci</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 3306:3306</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "$(</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">pwd</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">)/mysql_data:/var/lib/mysql"</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "$(</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">pwd</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">)/mysql_init:/docker-entrypoint-initdb.d"</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">  mysql:8.0</span></span></code></pre>
-<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br></div></div><p>通过本步骤我们就快速搭建起来一个用户名为root密码为123456的mysql数据库，后面配置需要用到该数据库。</p>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br></div></div><p>通过本步骤我们就快速搭建起来一个用户名为root密码为123456的mysql数据库，后面配置需要用到该数据库。</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"></span>
 <span class="line"><span style="--shiki-light:#6A737D;--shiki-dark:#6A737D">#再拉取qiqibot镜像</span></span>
 <span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> pull</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/qiqibot:latest</span></span></code></pre>
@@ -723,7 +897,7 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
         <item>
             <title><![CDATA[企业微信]]></title>
             <link>https://wcg.ymette.com/robot/qywx/</link>
-            <guid>https://wcg.ymette.com/robot/qywx/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/qywx/</guid>
             <pubDate>Sat, 10 Jan 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="企业微信" tabindex="-1">企业微信 <a class="header-anchor" href="#企业微信" aria-label="Permalink to &quot;企业微信&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -739,7 +913,7 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
         <item>
             <title><![CDATA[折淘客云端群采集插件教程]]></title>
             <link>https://wcg.ymette.com/robot/plugin/zhetaoke/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/zhetaoke/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/zhetaoke/</guid>
             <pubDate>Mon, 22 Sep 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="折淘客云端群采集插件教程" tabindex="-1">折淘客云端群采集插件教程 <a class="header-anchor" href="#折淘客云端群采集插件教程" aria-label="Permalink to &quot;折淘客云端群采集插件教程&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -819,7 +993,7 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
         <item>
             <title><![CDATA[企点机器人QYBot安装对接]]></title>
             <link>https://wcg.ymette.com/robot/plugin/qybot/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/qybot/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/qybot/</guid>
             <pubDate>Tue, 16 Sep 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="企点机器人qybot安装对接" tabindex="-1">企点机器人QYBot安装对接 <a class="header-anchor" href="#企点机器人qybot安装对接" aria-label="Permalink to &quot;企点机器人QYBot安装对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -923,7 +1097,7 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
         <item>
             <title><![CDATA[支付宝打款]]></title>
             <link>https://wcg.ymette.com/dog/pay/alipay.html</link>
-            <guid>https://wcg.ymette.com/dog/pay/alipay.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/pay/alipay.html</guid>
             <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="支付宝打款" tabindex="-1">支付宝打款 <a class="header-anchor" href="#支付宝打款" aria-label="Permalink to &quot;支付宝打款&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -1109,7 +1283,7 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
         <item>
             <title><![CDATA[结算打款]]></title>
             <link>https://wcg.ymette.com/dog/pay/</link>
-            <guid>https://wcg.ymette.com/dog/pay/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/pay/</guid>
             <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
 <p>返利结算方式有很多种，手动打款，自动打款都可以支持。
@@ -1133,7 +1307,7 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
         <item>
             <title><![CDATA[鲁班发单]]></title>
             <link>https://wcg.ymette.com/robot/ruban/group.html</link>
-            <guid>https://wcg.ymette.com/robot/ruban/group.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/ruban/group.html</guid>
             <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="鲁班发单" tabindex="-1">鲁班发单 <a class="header-anchor" href="#鲁班发单" aria-label="Permalink to &quot;鲁班发单&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -1365,59 +1539,9 @@ QiQiBot托管微信框架是贝索斯大佬年终作品。支持IPad、Mac模式
 <img class="VPImage" src="/images/robot/ruban/group/5.png" width="600" alt="">]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[鲁班自动化]]></title>
-            <link>https://wcg.ymette.com/robot/ruban/</link>
-            <guid>https://wcg.ymette.com/robot/ruban/</guid>
-            <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[<h1 id="鲁班自动化" tabindex="-1">鲁班自动化 <a class="header-anchor" href="#鲁班自动化" aria-label="Permalink to &quot;鲁班自动化&quot;">&ZeroWidthSpace;</a></h1>
-<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<p>鲁班自动化是一款基于微软UIAutomation自动化的机器人框架。
-<br>
-它可以自动发单（私发、群发），发圈（图片、文字、留言），因为不侵入其他程序，安全性较高。
-<br>
-它只能主动发送，不能接收消息，所以只能用于发单发圈。不能用于交互机器人。</p>
-</div>
-<h1 id="鲁班发单" tabindex="-1"><a href="/robot/ruban/group.html">鲁班发单</a> <a class="header-anchor" href="#鲁班发单" aria-label="Permalink to &quot;[鲁班发单](/robot/ruban/group)&quot;">&ZeroWidthSpace;</a></h1>
-<br>
-<h1 id="鲁班发圈" tabindex="-1"><a href="/robot/ruban/moments.html">鲁班发圈</a> <a class="header-anchor" href="#鲁班发圈" aria-label="Permalink to &quot;[鲁班发圈](/robot/ruban/moments)&quot;">&ZeroWidthSpace;</a></h1>
-<br>
-软件截图：
-<br>
-<img class="VPImage" src="/images/robot/ruban/1.png" width="650" alt="">
-<br>
-视频演示：
-<br>
-<video width="750"  controls>
-  <source src="/images/robot/ruban/0.mp4" type="video/mp4">
-    您的浏览器不支持 HTML5 video 标签。
-</video>]]></description>
-            <content:encoded><![CDATA[<h1 id="鲁班自动化" tabindex="-1">鲁班自动化 <a class="header-anchor" href="#鲁班自动化" aria-label="Permalink to &quot;鲁班自动化&quot;">&ZeroWidthSpace;</a></h1>
-<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<p>鲁班自动化是一款基于微软UIAutomation自动化的机器人框架。
-<br>
-它可以自动发单（私发、群发），发圈（图片、文字、留言），因为不侵入其他程序，安全性较高。
-<br>
-它只能主动发送，不能接收消息，所以只能用于发单发圈。不能用于交互机器人。</p>
-</div>
-<h1 id="鲁班发单" tabindex="-1"><a href="/robot/ruban/group.html">鲁班发单</a> <a class="header-anchor" href="#鲁班发单" aria-label="Permalink to &quot;[鲁班发单](/robot/ruban/group)&quot;">&ZeroWidthSpace;</a></h1>
-<br>
-<h1 id="鲁班发圈" tabindex="-1"><a href="/robot/ruban/moments.html">鲁班发圈</a> <a class="header-anchor" href="#鲁班发圈" aria-label="Permalink to &quot;[鲁班发圈](/robot/ruban/moments)&quot;">&ZeroWidthSpace;</a></h1>
-<br>
-软件截图：
-<br>
-<img class="VPImage" src="/images/robot/ruban/1.png" width="650" alt="">
-<br>
-视频演示：
-<br>
-<video width="750"  controls>
-  <source src="/images/robot/ruban/0.mp4" type="video/mp4">
-    您的浏览器不支持 HTML5 video 标签。
-</video>]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[SwiftBot微信托管]]></title>
             <link>https://wcg.ymette.com/robot/plugin/swiftbot/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/swiftbot/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/swiftbot/</guid>
             <pubDate>Thu, 22 May 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="swift托管微信安装和使用" tabindex="-1">Swift托管微信安装和使用 <a class="header-anchor" href="#swift托管微信安装和使用" aria-label="Permalink to &quot;Swift托管微信安装和使用&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -1599,7 +1723,7 @@ Swift托管微信框架是免费的微信框架。你只需要购买几块钱的
         <item>
             <title><![CDATA[飞鱼对接]]></title>
             <link>https://wcg.ymette.com/robot/fish/</link>
-            <guid>https://wcg.ymette.com/robot/fish/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/fish/</guid>
             <pubDate>Sat, 29 Mar 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="飞鱼框架对接" tabindex="-1">飞鱼框架对接 <a class="header-anchor" href="#飞鱼框架对接" aria-label="Permalink to &quot;飞鱼框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -1731,7 +1855,7 @@ Swift托管微信框架是免费的微信框架。你只需要购买几块钱的
         <item>
             <title><![CDATA[转发方式公众号对接（公众号转发）]]></title>
             <link>https://wcg.ymette.com/robot/gzh/forward.html</link>
-            <guid>https://wcg.ymette.com/robot/gzh/forward.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/gzh/forward.html</guid>
             <pubDate>Tue, 25 Feb 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="转发方式公众号的对接-公众号转发" tabindex="-1">转发方式公众号的对接（公众号转发） <a class="header-anchor" href="#转发方式公众号的对接-公众号转发" aria-label="Permalink to &quot;转发方式公众号的对接（公众号转发）&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -1887,7 +2011,7 @@ EncodingAESKey点击随机生成，并拷贝到记事本备用
         <item>
             <title><![CDATA[StarBot微信框架]]></title>
             <link>https://wcg.ymette.com/robot/plugin/starbot/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/starbot/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/starbot/</guid>
             <pubDate>Sat, 16 Nov 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="starbot微信框架安装和使用" tabindex="-1">StarBot微信框架安装和使用 <a class="header-anchor" href="#starbot微信框架安装和使用" aria-label="Permalink to &quot;StarBot微信框架安装和使用&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2037,7 +2161,7 @@ StarBot微信框架标准版支持消息收发等基础需求，专业版在标�
         <item>
             <title><![CDATA[GeweChat微信托管]]></title>
             <link>https://wcg.ymette.com/robot/plugin/gewe/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/gewe/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/gewe/</guid>
             <pubDate>Mon, 16 Sep 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="gewe托管微信安装和使用" tabindex="-1">GeWe托管微信安装和使用 <a class="header-anchor" href="#gewe托管微信安装和使用" aria-label="Permalink to &quot;GeWe托管微信安装和使用&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2209,7 +2333,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[点歌插件]]></title>
             <link>https://wcg.ymette.com/dog/music/</link>
-            <guid>https://wcg.ymette.com/dog/music/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/music/</guid>
             <pubDate>Fri, 06 Sep 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="点歌插件玩法" tabindex="-1">点歌插件玩法 <a class="header-anchor" href="#点歌插件玩法" aria-label="Permalink to &quot;点歌插件玩法&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2289,7 +2413,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[天气查询]]></title>
             <link>https://wcg.ymette.com/dog/weather/</link>
-            <guid>https://wcg.ymette.com/dog/weather/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/weather/</guid>
             <pubDate>Fri, 06 Sep 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="天气插件玩法" tabindex="-1">天气插件玩法 <a class="header-anchor" href="#天气插件玩法" aria-label="Permalink to &quot;天气插件玩法&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2349,7 +2473,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[短剧插件]]></title>
             <link>https://wcg.ymette.com/dog/shortvideo/</link>
-            <guid>https://wcg.ymette.com/dog/shortvideo/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/shortvideo/</guid>
             <pubDate>Sat, 24 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="短剧插件玩法" tabindex="-1">短剧插件玩法 <a class="header-anchor" href="#短剧插件玩法" aria-label="Permalink to &quot;短剧插件玩法&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2535,7 +2659,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[窗体发单]]></title>
             <link>https://wcg.ymette.com/dog/qunfa/window.html</link>
-            <guid>https://wcg.ymette.com/dog/qunfa/window.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/qunfa/window.html</guid>
             <pubDate>Thu, 22 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="窗体发单" tabindex="-1">窗体发单 <a class="header-anchor" href="#窗体发单" aria-label="Permalink to &quot;窗体发单&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2595,7 +2719,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[数据采集]]></title>
             <link>https://wcg.ymette.com/dog/caiji/</link>
-            <guid>https://wcg.ymette.com/dog/caiji/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/caiji/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="消息的采集" tabindex="-1">消息的采集 <a class="header-anchor" href="#消息的采集" aria-label="Permalink to &quot;消息的采集&quot;">&ZeroWidthSpace;</a></h1>
 <h2 id="_1-1-采集一个群" tabindex="-1">1.1 采集一个群 <a class="header-anchor" href="#_1-1-采集一个群" aria-label="Permalink to &quot;1.1 采集一个群&quot;">&ZeroWidthSpace;</a></h2>
@@ -2663,7 +2787,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[公众号搭建]]></title>
             <link>https://wcg.ymette.com/dog/gzh/</link>
-            <guid>https://wcg.ymette.com/dog/gzh/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/gzh/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="公众号相关" tabindex="-1">公众号相关 <a class="header-anchor" href="#公众号相关" aria-label="Permalink to &quot;公众号相关&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2723,7 +2847,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[旺财教程]]></title>
             <link>https://wcg.ymette.com/dog/</link>
-            <guid>https://wcg.ymette.com/dog/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="旺财狗教程总章" tabindex="-1">旺财狗教程总章 <a class="header-anchor" href="#旺财狗教程总章" aria-label="Permalink to &quot;旺财狗教程总章&quot;">&ZeroWidthSpace;</a></h1>
 <p>下面的内容我已经做了分类，可选择性阅读。</p>
@@ -2755,7 +2879,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[朋友圈发单]]></title>
             <link>https://wcg.ymette.com/dog/pyq/</link>
-            <guid>https://wcg.ymette.com/dog/pyq/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/pyq/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="朋友圈发单" tabindex="-1">朋友圈发单 <a class="header-anchor" href="#朋友圈发单" aria-label="Permalink to &quot;朋友圈发单&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2815,7 +2939,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[定时消息]]></title>
             <link>https://wcg.ymette.com/dog/qunfa/dingshi.html</link>
-            <guid>https://wcg.ymette.com/dog/qunfa/dingshi.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/qunfa/dingshi.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="定时消息的群发" tabindex="-1">定时消息的群发 <a class="header-anchor" href="#定时消息的群发" aria-label="Permalink to &quot;定时消息的群发&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2869,7 +2993,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[返利发单]]></title>
             <link>https://wcg.ymette.com/dog/qunfa/fanli.html</link>
-            <guid>https://wcg.ymette.com/dog/qunfa/fanli.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/qunfa/fanli.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="返利的群发" tabindex="-1">返利的群发 <a class="header-anchor" href="#返利的群发" aria-label="Permalink to &quot;返利的群发&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2909,13 +3033,13 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[消息群发]]></title>
             <link>https://wcg.ymette.com/dog/qunfa/</link>
-            <guid>https://wcg.ymette.com/dog/qunfa/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/qunfa/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[消息群发]]></title>
             <link>https://wcg.ymette.com/dog/qunfa/simple.html</link>
-            <guid>https://wcg.ymette.com/dog/qunfa/simple.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/qunfa/simple.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="消息的群发" tabindex="-1">消息的群发 <a class="header-anchor" href="#消息的群发" aria-label="Permalink to &quot;消息的群发&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -2999,7 +3123,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[返利机器人]]></title>
             <link>https://wcg.ymette.com/dog/rebate/</link>
-            <guid>https://wcg.ymette.com/dog/rebate/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/rebate/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="返利机器人" tabindex="-1">返利机器人 <a class="header-anchor" href="#返利机器人" aria-label="Permalink to &quot;返利机器人&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -3111,7 +3235,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[自带命令]]></title>
             <link>https://wcg.ymette.com/dog/rebate/key.html</link>
-            <guid>https://wcg.ymette.com/dog/rebate/key.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/dog/rebate/key.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="旺财狗自带命令" tabindex="-1">旺财狗自带命令 <a class="header-anchor" href="#旺财狗自带命令" aria-label="Permalink to &quot;旺财狗自带命令&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -3433,7 +3557,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[网盘下载]]></title>
             <link>https://wcg.ymette.com/download/</link>
-            <guid>https://wcg.ymette.com/download/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/download/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="下载" tabindex="-1">下载 <a class="header-anchor" href="#下载" aria-label="Permalink to &quot;下载&quot;">&ZeroWidthSpace;</a></h1>
 <!-- <VideoLink bvId="BV1FY4y1f7nx">还没找到实习的小伙伴看过来，2023 年春招还有机会 | 经验分享，不必焦虑 B 站视频传送门</VideoLink> -->
@@ -3473,7 +3597,7 @@ GeWe收费版支持发圈发视频号等功能。如需购买可以联系我。
         <item>
             <title><![CDATA[快速开始]]></title>
             <link>https://wcg.ymette.com/guide.html</link>
-            <guid>https://wcg.ymette.com/guide.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/guide.html</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="快速开始" tabindex="-1">快速开始 <a class="header-anchor" href="#快速开始" aria-label="Permalink to &quot;快速开始&quot;">&ZeroWidthSpace;</a></h1>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
@@ -3751,7 +3875,7 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[旺财狗]]></title>
             <link>https://wcg.ymette.com/</link>
-            <guid>https://wcg.ymette.com/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<VPTeamPage>
   <VPTeamPageTitle>
@@ -3781,7 +3905,7 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[自动通过好友请求]]></title>
             <link>https://wcg.ymette.com/robot/agree.html</link>
-            <guid>https://wcg.ymette.com/robot/agree.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/agree.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="自动通过好友请求" tabindex="-1">自动通过好友请求 <a class="header-anchor" href="#自动通过好友请求" aria-label="Permalink to &quot;自动通过好友请求&quot;">&ZeroWidthSpace;</a></h1>
 <p>只要你对接的机器人支持，旺财狗都会自动通过好友请求</p>
@@ -3807,7 +3931,7 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[邀请进群]]></title>
             <link>https://wcg.ymette.com/robot/invite.html</link>
-            <guid>https://wcg.ymette.com/robot/invite.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/invite.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="邀请进群" tabindex="-1">邀请进群 <a class="header-anchor" href="#邀请进群" aria-label="Permalink to &quot;邀请进群&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -3853,7 +3977,7 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[踢出群聊]]></title>
             <link>https://wcg.ymette.com/robot/kick.html</link>
-            <guid>https://wcg.ymette.com/robot/kick.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/kick.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="踢出群聊" tabindex="-1">踢出群聊 <a class="header-anchor" href="#踢出群聊" aria-label="Permalink to &quot;踢出群聊&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -3897,13 +4021,13 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[朋友圈]]></title>
             <link>https://wcg.ymette.com/robot/pyq/</link>
-            <guid>https://wcg.ymette.com/robot/pyq/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/pyq/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[朋友圈点赞]]></title>
             <link>https://wcg.ymette.com/robot/pyq/like.html</link>
-            <guid>https://wcg.ymette.com/robot/pyq/like.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/pyq/like.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="朋友圈点赞" tabindex="-1">朋友圈点赞 <a class="header-anchor" href="#朋友圈点赞" aria-label="Permalink to &quot;朋友圈点赞&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -3935,7 +4059,7 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[关键词回复]]></title>
             <link>https://wcg.ymette.com/robot/reply.html</link>
-            <guid>https://wcg.ymette.com/robot/reply.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/reply.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="关键词回复" tabindex="-1">关键词回复 <a class="header-anchor" href="#关键词回复" aria-label="Permalink to &quot;关键词回复&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -3999,7 +4123,7 @@ Linux版本的手动安装和windows一样，也是创建一个目录。
         <item>
             <title><![CDATA[公众号对接]]></title>
             <link>https://wcg.ymette.com/robot/gzh/</link>
-            <guid>https://wcg.ymette.com/robot/gzh/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/gzh/</guid>
             <pubDate>Sat, 17 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="公众号的对接" tabindex="-1">公众号的对接 <a class="header-anchor" href="#公众号的对接" aria-label="Permalink to &quot;公众号的对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -4137,7 +4261,7 @@ EncodingAESKey点击随机生成，并拷贝到记事本备用
         <item>
             <title><![CDATA[LLOnebot对接]]></title>
             <link>https://wcg.ymette.com/robot/qq/llonebot.html</link>
-            <guid>https://wcg.ymette.com/robot/qq/llonebot.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/qq/llonebot.html</guid>
             <pubDate>Sat, 17 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="llonebot对接" tabindex="-1">LLOnebot对接 <a class="header-anchor" href="#llonebot对接" aria-label="Permalink to &quot;LLOnebot对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -4409,7 +4533,7 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[机器人教程]]></title>
             <link>https://wcg.ymette.com/robot/</link>
-            <guid>https://wcg.ymette.com/robot/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="微信-qq机器人对接教程总章" tabindex="-1">微信|QQ机器人对接教程总章 <a class="header-anchor" href="#微信-qq机器人对接教程总章" aria-label="Permalink to &quot;微信|QQ机器人对接教程总章&quot;">&ZeroWidthSpace;</a></h1>
 <p>下面的内容我已经做了分类，可选择性阅读。</p>
@@ -4523,7 +4647,7 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[插件对接]]></title>
             <link>https://wcg.ymette.com/robot/plugin/</link>
-            <guid>https://wcg.ymette.com/robot/plugin/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/plugin/</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="插件类型的机器人框架对接" tabindex="-1">插件类型的机器人框架对接 <a class="header-anchor" href="#插件类型的机器人框架对接" aria-label="Permalink to &quot;插件类型的机器人框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -4623,13 +4747,63 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[QQ对接]]></title>
             <link>https://wcg.ymette.com/robot/qq/</link>
-            <guid>https://wcg.ymette.com/robot/qq/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/qq/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[鲁班自动化]]></title>
+            <link>https://wcg.ymette.com/robot/ruban/</link>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/ruban/</guid>
+            <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h1 id="鲁班自动化" tabindex="-1">鲁班自动化 <a class="header-anchor" href="#鲁班自动化" aria-label="Permalink to &quot;鲁班自动化&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p>鲁班自动化是一款基于微软UIAutomation自动化的机器人框架。
+<br>
+它可以自动发单（私发、群发），发圈（图片、文字、留言），因为不侵入其他程序，安全性较高。
+<br>
+它只能主动发送，不能接收消息，所以只能用于发单发圈。不能用于交互机器人。</p>
+</div>
+<h1 id="鲁班发单" tabindex="-1"><a href="/robot/ruban/group.html">鲁班发单</a> <a class="header-anchor" href="#鲁班发单" aria-label="Permalink to &quot;[鲁班发单](/robot/ruban/group)&quot;">&ZeroWidthSpace;</a></h1>
+<br>
+<h1 id="鲁班发圈" tabindex="-1"><a href="/robot/ruban/moments.html">鲁班发圈</a> <a class="header-anchor" href="#鲁班发圈" aria-label="Permalink to &quot;[鲁班发圈](/robot/ruban/moments)&quot;">&ZeroWidthSpace;</a></h1>
+<br>
+软件截图：
+<br>
+<img class="VPImage" src="/images/robot/ruban/1.png" width="650" alt="">
+<br>
+视频演示：
+<br>
+<video width="750"  controls>
+  <source src="/images/robot/ruban/0.mp4" type="video/mp4">
+    您的浏览器不支持 HTML5 video 标签。
+</video>]]></description>
+            <content:encoded><![CDATA[<h1 id="鲁班自动化" tabindex="-1">鲁班自动化 <a class="header-anchor" href="#鲁班自动化" aria-label="Permalink to &quot;鲁班自动化&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p>鲁班自动化是一款基于微软UIAutomation自动化的机器人框架。
+<br>
+它可以自动发单（私发、群发），发圈（图片、文字、留言），因为不侵入其他程序，安全性较高。
+<br>
+它只能主动发送，不能接收消息，所以只能用于发单发圈。不能用于交互机器人。</p>
+</div>
+<h1 id="鲁班发单" tabindex="-1"><a href="/robot/ruban/group.html">鲁班发单</a> <a class="header-anchor" href="#鲁班发单" aria-label="Permalink to &quot;[鲁班发单](/robot/ruban/group)&quot;">&ZeroWidthSpace;</a></h1>
+<br>
+<h1 id="鲁班发圈" tabindex="-1"><a href="/robot/ruban/moments.html">鲁班发圈</a> <a class="header-anchor" href="#鲁班发圈" aria-label="Permalink to &quot;[鲁班发圈](/robot/ruban/moments)&quot;">&ZeroWidthSpace;</a></h1>
+<br>
+软件截图：
+<br>
+<img class="VPImage" src="/images/robot/ruban/1.png" width="650" alt="">
+<br>
+视频演示：
+<br>
+<video width="750"  controls>
+  <source src="/images/robot/ruban/0.mp4" type="video/mp4">
+    您的浏览器不支持 HTML5 video 标签。
+</video>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[鲁班发圈]]></title>
             <link>https://wcg.ymette.com/robot/ruban/moments.html</link>
-            <guid>https://wcg.ymette.com/robot/ruban/moments.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/ruban/moments.html</guid>
             <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="鲁班发圈" tabindex="-1">鲁班发圈 <a class="header-anchor" href="#鲁班发圈" aria-label="Permalink to &quot;鲁班发圈&quot;">&ZeroWidthSpace;</a></h1>
 <p>下面的内容我已经做了分类，可选择性阅读。</p>
@@ -4723,7 +4897,7 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[美团外卖]]></title>
             <link>https://wcg.ymette.com/union/mt/</link>
-            <guid>https://wcg.ymette.com/union/mt/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/mt/</guid>
             <pubDate>Fri, 27 Jun 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="美团外卖" tabindex="-1">美团外卖 <a class="header-anchor" href="#美团外卖" aria-label="Permalink to &quot;美团外卖&quot;">&ZeroWidthSpace;</a></h1>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
@@ -4739,7 +4913,7 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[返利文案模板]]></title>
             <link>https://wcg.ymette.com/union/template/</link>
-            <guid>https://wcg.ymette.com/union/template/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/template/</guid>
             <pubDate>Sat, 24 May 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="模板简介" tabindex="-1">模板简介 <a class="header-anchor" href="#模板简介" aria-label="Permalink to &quot;模板简介&quot;">&ZeroWidthSpace;</a></h1>
 <p>模板指的是文案模板，配置后，可向返利用户展示自己想要的文案展现形式。</p>
@@ -4987,7 +5161,7 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[礼金教程索引]]></title>
             <link>https://wcg.ymette.com/union/gift/</link>
-            <guid>https://wcg.ymette.com/union/gift/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/gift/</guid>
             <pubDate>Sat, 29 Mar 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="礼金教程总章" tabindex="-1">礼金教程总章 <a class="header-anchor" href="#礼金教程总章" aria-label="Permalink to &quot;礼金教程总章&quot;">&ZeroWidthSpace;</a></h1>
 <p>下面的内容我已经做了分类，可选择性阅读。</p>
@@ -5055,7 +5229,7 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
         <item>
             <title><![CDATA[京东礼金设置 ]]></title>
             <link>https://wcg.ymette.com/union/gift/jd.html</link>
-            <guid>https://wcg.ymette.com/union/gift/jd.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/gift/jd.html</guid>
             <pubDate>Sat, 29 Mar 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="京东礼金设置" tabindex="-1">京东礼金设置 <a class="header-anchor" href="#京东礼金设置" aria-label="Permalink to &quot;京东礼金设置&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -5127,9 +5301,55 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
 ]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[扩展礼金参数]]></title>
+            <link>https://wcg.ymette.com/union/gift/other.html</link>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/gift/other.html</guid>
+            <pubDate>Sat, 29 Mar 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h1 id="扩展礼金参数" tabindex="-1">扩展礼金参数 <a class="header-anchor" href="#扩展礼金参数" aria-label="Permalink to &quot;扩展礼金参数&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p>扩展礼金参数为全局参数。可以有效提供礼金话术、礼金撤回、礼金预警等相关扩展功能</p>
+</div>
+<h2 id="_1-礼金话术" tabindex="-1">1 礼金话术 <a class="header-anchor" href="#_1-礼金话术" aria-label="Permalink to &quot;1 礼金话术&quot;">&ZeroWidthSpace;</a></h2>
+<ul>
+<li>
+<h3 id="_1-1-话术设置" tabindex="-1">1.1 话术设置 <a class="header-anchor" href="#_1-1-话术设置" aria-label="Permalink to &quot;1.1 话术设置&quot;">&ZeroWidthSpace;</a></h3>
+</li>
+</ul>
+<blockquote>
+<p>设置礼金话术，可以根据礼金金额大小，引导用户快速成单，理解券的价值等</p>
+</blockquote>
+<img class="VPImage" src="/images/union/gift/other/1.png" height="450" width="450" alt="">
+<p>点击设置话术，即可添加礼金话术。</p>
+<p>这里起始金额可以从0或者1元为基础设置。</p>
+<p>当0开始时，没有礼金也会提示相应的话术。</p>
+<p>当1元开始时，是有礼金的产品才提供话术，没有礼金的就不再提供话术了。</p>
+<img class="VPImage" src="/images/union/gift/other/2.png" height="450" width="450" alt="">
+]]></description>
+            <content:encoded><![CDATA[<h1 id="扩展礼金参数" tabindex="-1">扩展礼金参数 <a class="header-anchor" href="#扩展礼金参数" aria-label="Permalink to &quot;扩展礼金参数&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p>扩展礼金参数为全局参数。可以有效提供礼金话术、礼金撤回、礼金预警等相关扩展功能</p>
+</div>
+<h2 id="_1-礼金话术" tabindex="-1">1 礼金话术 <a class="header-anchor" href="#_1-礼金话术" aria-label="Permalink to &quot;1 礼金话术&quot;">&ZeroWidthSpace;</a></h2>
+<ul>
+<li>
+<h3 id="_1-1-话术设置" tabindex="-1">1.1 话术设置 <a class="header-anchor" href="#_1-1-话术设置" aria-label="Permalink to &quot;1.1 话术设置&quot;">&ZeroWidthSpace;</a></h3>
+</li>
+</ul>
+<blockquote>
+<p>设置礼金话术，可以根据礼金金额大小，引导用户快速成单，理解券的价值等</p>
+</blockquote>
+<img class="VPImage" src="/images/union/gift/other/1.png" height="450" width="450" alt="">
+<p>点击设置话术，即可添加礼金话术。</p>
+<p>这里起始金额可以从0或者1元为基础设置。</p>
+<p>当0开始时，没有礼金也会提示相应的话术。</p>
+<p>当1元开始时，是有礼金的产品才提供话术，没有礼金的就不再提供话术了。</p>
+<img class="VPImage" src="/images/union/gift/other/2.png" height="450" width="450" alt="">
+]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[鹊桥中继教程]]></title>
             <link>https://wcg.ymette.com/robot/tunnel/</link>
-            <guid>https://wcg.ymette.com/robot/tunnel/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/tunnel/</guid>
             <pubDate>Fri, 14 Feb 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="如何使用鹊桥中继" tabindex="-1">如何使用鹊桥中继 <a class="header-anchor" href="#如何使用鹊桥中继" aria-label="Permalink to &quot;如何使用鹊桥中继&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -5293,139 +5513,9 @@ LiteLoaderQQNT 是 QQNT 的插件加载器，一般在 QQNT 的环境内简称�
 ]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[其他框架对接]]></title>
-            <link>https://wcg.ymette.com/robot/wx/others.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/others.html</guid>
-            <pubDate>Sat, 17 Aug 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[<h1 id="这不是终章" tabindex="-1">这不是终章 <a class="header-anchor" href="#这不是终章" aria-label="Permalink to &quot;这不是终章&quot;">&ZeroWidthSpace;</a></h1>
-<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
-<br>
-还对接了很多其他机器人框架，比如微信的千寻框架。QQ的go-cq、myqq等框架，但是目前用的人并不多了，这里就不一一再做教程了。
-以后如果有新的好用的机器人框架，我们经过技术对接后，会上架<font color="green">插件中心</font>，并第一时间更新教程，所以本文叫“这不是终章”！</p>
-<img class="VPImage" src="/images/robot/kv/1.png" height="500" width="500" alt="">
-]]></description>
-            <content:encoded><![CDATA[<h1 id="这不是终章" tabindex="-1">这不是终章 <a class="header-anchor" href="#这不是终章" aria-label="Permalink to &quot;这不是终章&quot;">&ZeroWidthSpace;</a></h1>
-<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
-<br>
-还对接了很多其他机器人框架，比如微信的千寻框架。QQ的go-cq、myqq等框架，但是目前用的人并不多了，这里就不一一再做教程了。
-以后如果有新的好用的机器人框架，我们经过技术对接后，会上架<font color="green">插件中心</font>，并第一时间更新教程，所以本文叫“这不是终章”！</p>
-<img class="VPImage" src="/images/robot/kv/1.png" height="500" width="500" alt="">
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[E小天框架对接]]></title>
-            <link>https://wcg.ymette.com/robot/wx/ext.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/ext.html</guid>
-            <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
-            <description><![CDATA[<h1 id="e小天框架对接" tabindex="-1">E小天框架对接 <a class="header-anchor" href="#e小天框架对接" aria-label="Permalink to &quot;E小天框架对接&quot;">&ZeroWidthSpace;</a></h1>
-<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
-<br>
-E小天能够兼容大部分版本的微信，是个收费框架
-<br>本文只有视频教程，请点击视频教程观看。</p>
-</div>
-<h2 id="_1-下载" tabindex="-1">1 下载 <a class="header-anchor" href="#_1-下载" aria-label="Permalink to &quot;1 下载&quot;">&ZeroWidthSpace;</a></h2>
-<p>主程序：<a href="http://www.wxext.cn/" target="_blank" rel="noreferrer">e小天</a>
-<br>微信版本：任意</p>
-<h2 id="_2-视频教程" tabindex="-1">2 视频教程 <a class="header-anchor" href="#_2-视频教程" aria-label="Permalink to &quot;2 视频教程&quot;">&ZeroWidthSpace;</a></h2>
-<VideoLink bvId="7302810351882797568">旺财狗对接微信框架木牛流马</VideoLink><div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<br>
-下面说一下一些特殊情况：
-<br>
-很多人配置完了，发现并没有成功。我来总结下哪些因素会导致失败。
-<br>
-1，防火墙，linux也有防火墙，windows也有防火墙，你可以尝试临时关闭防火墙再测试！
-<br>
-2，云主机的安全策略，如果你是部署在云服务器上的，你就要去云服务器控制面板开放主机的对外开放端口。
-<br>
-3，很多云主机内部不能用127.0.0.1作为通讯ip，即使是本机访问本机也不能。需要把ip改成云主机的公网IP。
-<br>
-4,检查端口是否可以用浏览器访问，这是检查问题的有用方法！
-</div>
-]]></description>
-            <content:encoded><![CDATA[<h1 id="e小天框架对接" tabindex="-1">E小天框架对接 <a class="header-anchor" href="#e小天框架对接" aria-label="Permalink to &quot;E小天框架对接&quot;">&ZeroWidthSpace;</a></h1>
-<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
-<br>
-E小天能够兼容大部分版本的微信，是个收费框架
-<br>本文只有视频教程，请点击视频教程观看。</p>
-</div>
-<h2 id="_1-下载" tabindex="-1">1 下载 <a class="header-anchor" href="#_1-下载" aria-label="Permalink to &quot;1 下载&quot;">&ZeroWidthSpace;</a></h2>
-<p>主程序：<a href="http://www.wxext.cn/" target="_blank" rel="noreferrer">e小天</a>
-<br>微信版本：任意</p>
-<h2 id="_2-视频教程" tabindex="-1">2 视频教程 <a class="header-anchor" href="#_2-视频教程" aria-label="Permalink to &quot;2 视频教程&quot;">&ZeroWidthSpace;</a></h2>
-<VideoLink bvId="7302810351882797568">旺财狗对接微信框架木牛流马</VideoLink><div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<br>
-下面说一下一些特殊情况：
-<br>
-很多人配置完了，发现并没有成功。我来总结下哪些因素会导致失败。
-<br>
-1，防火墙，linux也有防火墙，windows也有防火墙，你可以尝试临时关闭防火墙再测试！
-<br>
-2，云主机的安全策略，如果你是部署在云服务器上的，你就要去云服务器控制面板开放主机的对外开放端口。
-<br>
-3，很多云主机内部不能用127.0.0.1作为通讯ip，即使是本机访问本机也不能。需要把ip改成云主机的公网IP。
-<br>
-4,检查端口是否可以用浏览器访问，这是检查问题的有用方法！
-</div>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[微信对接]]></title>
-            <link>https://wcg.ymette.com/robot/wx/</link>
-            <guid>https://wcg.ymette.com/robot/wx/</guid>
-            <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[扩展礼金参数]]></title>
-            <link>https://wcg.ymette.com/union/gift/other.html</link>
-            <guid>https://wcg.ymette.com/union/gift/other.html</guid>
-            <pubDate>Sat, 29 Mar 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[<h1 id="扩展礼金参数" tabindex="-1">扩展礼金参数 <a class="header-anchor" href="#扩展礼金参数" aria-label="Permalink to &quot;扩展礼金参数&quot;">&ZeroWidthSpace;</a></h1>
-<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<p>扩展礼金参数为全局参数。可以有效提供礼金话术、礼金撤回、礼金预警等相关扩展功能</p>
-</div>
-<h2 id="_1-礼金话术" tabindex="-1">1 礼金话术 <a class="header-anchor" href="#_1-礼金话术" aria-label="Permalink to &quot;1 礼金话术&quot;">&ZeroWidthSpace;</a></h2>
-<ul>
-<li>
-<h3 id="_1-1-话术设置" tabindex="-1">1.1 话术设置 <a class="header-anchor" href="#_1-1-话术设置" aria-label="Permalink to &quot;1.1 话术设置&quot;">&ZeroWidthSpace;</a></h3>
-</li>
-</ul>
-<blockquote>
-<p>设置礼金话术，可以根据礼金金额大小，引导用户快速成单，理解券的价值等</p>
-</blockquote>
-<img class="VPImage" src="/images/union/gift/other/1.png" height="450" width="450" alt="">
-<p>点击设置话术，即可添加礼金话术。</p>
-<p>这里起始金额可以从0或者1元为基础设置。</p>
-<p>当0开始时，没有礼金也会提示相应的话术。</p>
-<p>当1元开始时，是有礼金的产品才提供话术，没有礼金的就不再提供话术了。</p>
-<img class="VPImage" src="/images/union/gift/other/2.png" height="450" width="450" alt="">
-]]></description>
-            <content:encoded><![CDATA[<h1 id="扩展礼金参数" tabindex="-1">扩展礼金参数 <a class="header-anchor" href="#扩展礼金参数" aria-label="Permalink to &quot;扩展礼金参数&quot;">&ZeroWidthSpace;</a></h1>
-<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
-<p>扩展礼金参数为全局参数。可以有效提供礼金话术、礼金撤回、礼金预警等相关扩展功能</p>
-</div>
-<h2 id="_1-礼金话术" tabindex="-1">1 礼金话术 <a class="header-anchor" href="#_1-礼金话术" aria-label="Permalink to &quot;1 礼金话术&quot;">&ZeroWidthSpace;</a></h2>
-<ul>
-<li>
-<h3 id="_1-1-话术设置" tabindex="-1">1.1 话术设置 <a class="header-anchor" href="#_1-1-话术设置" aria-label="Permalink to &quot;1.1 话术设置&quot;">&ZeroWidthSpace;</a></h3>
-</li>
-</ul>
-<blockquote>
-<p>设置礼金话术，可以根据礼金金额大小，引导用户快速成单，理解券的价值等</p>
-</blockquote>
-<img class="VPImage" src="/images/union/gift/other/1.png" height="450" width="450" alt="">
-<p>点击设置话术，即可添加礼金话术。</p>
-<p>这里起始金额可以从0或者1元为基础设置。</p>
-<p>当0开始时，没有礼金也会提示相应的话术。</p>
-<p>当1元开始时，是有礼金的产品才提供话术，没有礼金的就不再提供话术了。</p>
-<img class="VPImage" src="/images/union/gift/other/2.png" height="450" width="450" alt="">
-]]></content:encoded>
-        </item>
-        <item>
             <title><![CDATA[淘宝渠道关系rid ]]></title>
             <link>https://wcg.ymette.com/union/tb/rid.html</link>
-            <guid>https://wcg.ymette.com/union/tb/rid.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/rid.html</guid>
             <pubDate>Wed, 21 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="淘宝渠道关系rid" tabindex="-1">淘宝渠道关系rid <a class="header-anchor" href="#淘宝渠道关系rid" aria-label="Permalink to &quot;淘宝渠道关系rid&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -5539,7 +5629,7 @@ E小天能够兼容大部分版本的微信，是个收费框架
         <item>
             <title><![CDATA[唯品会对接到旺财狗 ]]></title>
             <link>https://wcg.ymette.com/union/wph/bind.html</link>
-            <guid>https://wcg.ymette.com/union/wph/bind.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/wph/bind.html</guid>
             <pubDate>Mon, 19 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="唯品会对接到旺财狗" tabindex="-1">唯品会对接到旺财狗 <a class="header-anchor" href="#唯品会对接到旺财狗" aria-label="Permalink to &quot;唯品会对接到旺财狗&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -5593,9 +5683,73 @@ E小天能够兼容大部分版本的微信，是个收费框架
 ]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[E小天框架对接]]></title>
+            <link>https://wcg.ymette.com/robot/wx/ext.html</link>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/ext.html</guid>
+            <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h1 id="e小天框架对接" tabindex="-1">E小天框架对接 <a class="header-anchor" href="#e小天框架对接" aria-label="Permalink to &quot;E小天框架对接&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
+<br>
+E小天能够兼容大部分版本的微信，是个收费框架
+<br>本文只有视频教程，请点击视频教程观看。</p>
+</div>
+<h2 id="_1-下载" tabindex="-1">1 下载 <a class="header-anchor" href="#_1-下载" aria-label="Permalink to &quot;1 下载&quot;">&ZeroWidthSpace;</a></h2>
+<p>主程序：<a href="http://www.wxext.cn/" target="_blank" rel="noreferrer">e小天</a>
+<br>微信版本：任意</p>
+<h2 id="_2-视频教程" tabindex="-1">2 视频教程 <a class="header-anchor" href="#_2-视频教程" aria-label="Permalink to &quot;2 视频教程&quot;">&ZeroWidthSpace;</a></h2>
+<VideoLink bvId="7302810351882797568">旺财狗对接微信框架木牛流马</VideoLink><div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<br>
+下面说一下一些特殊情况：
+<br>
+很多人配置完了，发现并没有成功。我来总结下哪些因素会导致失败。
+<br>
+1，防火墙，linux也有防火墙，windows也有防火墙，你可以尝试临时关闭防火墙再测试！
+<br>
+2，云主机的安全策略，如果你是部署在云服务器上的，你就要去云服务器控制面板开放主机的对外开放端口。
+<br>
+3，很多云主机内部不能用127.0.0.1作为通讯ip，即使是本机访问本机也不能。需要把ip改成云主机的公网IP。
+<br>
+4,检查端口是否可以用浏览器访问，这是检查问题的有用方法！
+</div>
+]]></description>
+            <content:encoded><![CDATA[<h1 id="e小天框架对接" tabindex="-1">E小天框架对接 <a class="header-anchor" href="#e小天框架对接" aria-label="Permalink to &quot;E小天框架对接&quot;">&ZeroWidthSpace;</a></h1>
+<div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
+<br>
+E小天能够兼容大部分版本的微信，是个收费框架
+<br>本文只有视频教程，请点击视频教程观看。</p>
+</div>
+<h2 id="_1-下载" tabindex="-1">1 下载 <a class="header-anchor" href="#_1-下载" aria-label="Permalink to &quot;1 下载&quot;">&ZeroWidthSpace;</a></h2>
+<p>主程序：<a href="http://www.wxext.cn/" target="_blank" rel="noreferrer">e小天</a>
+<br>微信版本：任意</p>
+<h2 id="_2-视频教程" tabindex="-1">2 视频教程 <a class="header-anchor" href="#_2-视频教程" aria-label="Permalink to &quot;2 视频教程&quot;">&ZeroWidthSpace;</a></h2>
+<VideoLink bvId="7302810351882797568">旺财狗对接微信框架木牛流马</VideoLink><div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
+<br>
+下面说一下一些特殊情况：
+<br>
+很多人配置完了，发现并没有成功。我来总结下哪些因素会导致失败。
+<br>
+1，防火墙，linux也有防火墙，windows也有防火墙，你可以尝试临时关闭防火墙再测试！
+<br>
+2，云主机的安全策略，如果你是部署在云服务器上的，你就要去云服务器控制面板开放主机的对外开放端口。
+<br>
+3，很多云主机内部不能用127.0.0.1作为通讯ip，即使是本机访问本机也不能。需要把ip改成云主机的公网IP。
+<br>
+4,检查端口是否可以用浏览器访问，这是检查问题的有用方法！
+</div>
+]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[微信对接]]></title>
+            <link>https://wcg.ymette.com/robot/wx/</link>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/</guid>
+            <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[联盟教程索引]]></title>
             <link>https://wcg.ymette.com/union/</link>
-            <guid>https://wcg.ymette.com/union/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="联盟教程总章" tabindex="-1">联盟教程总章 <a class="header-anchor" href="#联盟教程总章" aria-label="Permalink to &quot;联盟教程总章&quot;">&ZeroWidthSpace;</a></h1>
 <p>下面的内容我已经做了分类，可选择性阅读。</p>
@@ -5807,7 +5961,7 @@ E小天能够兼容大部分版本的微信，是个收费框架
         <item>
             <title><![CDATA[创建一个属于自己的京东联盟账号 ]]></title>
             <link>https://wcg.ymette.com/union/jd/account.html</link>
-            <guid>https://wcg.ymette.com/union/jd/account.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/jd/account.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="创建一个属于自己的京东联盟账号" tabindex="-1">创建一个属于自己的京东联盟账号 <a class="header-anchor" href="#创建一个属于自己的京东联盟账号" aria-label="Permalink to &quot;创建一个属于自己的京东联盟账号&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -5901,7 +6055,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[获取到的京东联盟账号填入到旺财狗 ]]></title>
             <link>https://wcg.ymette.com/union/jd/duijie.html</link>
-            <guid>https://wcg.ymette.com/union/jd/duijie.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/jd/duijie.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="获取到的京东联盟账号填入到旺财狗" tabindex="-1">获取到的京东联盟账号填入到旺财狗 <a class="header-anchor" href="#获取到的京东联盟账号填入到旺财狗" aria-label="Permalink to &quot;获取到的京东联盟账号填入到旺财狗&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -5947,7 +6101,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[创建多多进宝账户 ]]></title>
             <link>https://wcg.ymette.com/union/pdd/account.html</link>
-            <guid>https://wcg.ymette.com/union/pdd/account.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/pdd/account.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="创建多多进宝账户" tabindex="-1">创建多多进宝账户 <a class="header-anchor" href="#创建多多进宝账户" aria-label="Permalink to &quot;创建多多进宝账户&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6015,7 +6169,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[多多进宝、多多开放平台设置到旺财狗 ]]></title>
             <link>https://wcg.ymette.com/union/pdd/bind.html</link>
-            <guid>https://wcg.ymette.com/union/pdd/bind.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/pdd/bind.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="多多进宝、多多开放平台设置到旺财狗" tabindex="-1">多多进宝、多多开放平台设置到旺财狗 <a class="header-anchor" href="#多多进宝、多多开放平台设置到旺财狗" aria-label="Permalink to &quot;多多进宝、多多开放平台设置到旺财狗&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6081,7 +6235,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[注册多多开放平台 ]]></title>
             <link>https://wcg.ymette.com/union/pdd/open.html</link>
-            <guid>https://wcg.ymette.com/union/pdd/open.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/pdd/open.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="注册多多开放平台" tabindex="-1">注册多多开放平台 <a class="header-anchor" href="#注册多多开放平台" aria-label="Permalink to &quot;注册多多开放平台&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6163,7 +6317,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[让自己的淘宝账号成为联盟账号 ]]></title>
             <link>https://wcg.ymette.com/union/tb/account.html</link>
-            <guid>https://wcg.ymette.com/union/tb/account.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/account.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="让自己的淘宝账号成为联盟账号" tabindex="-1">让自己的淘宝账号成为联盟账号 <a class="header-anchor" href="#让自己的淘宝账号成为联盟账号" aria-label="Permalink to &quot;让自己的淘宝账号成为联盟账号&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6209,7 +6363,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[备案自己的聊天群或者网站到淘宝联盟 ]]></title>
             <link>https://wcg.ymette.com/union/tb/beian.html</link>
-            <guid>https://wcg.ymette.com/union/tb/beian.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/beian.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="备案自己的聊天群或者网站到淘宝联盟" tabindex="-1">备案自己的聊天群或者网站到淘宝联盟 <a class="header-anchor" href="#备案自己的聊天群或者网站到淘宝联盟" aria-label="Permalink to &quot;备案自己的聊天群或者网站到淘宝联盟&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6269,7 +6423,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[大淘客的对接 ]]></title>
             <link>https://wcg.ymette.com/union/tb/dataoke.html</link>
-            <guid>https://wcg.ymette.com/union/tb/dataoke.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/dataoke.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="大淘客的对接" tabindex="-1">大淘客的对接 <a class="header-anchor" href="#大淘客的对接" aria-label="Permalink to &quot;大淘客的对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6369,7 +6523,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[获取到的京东联盟账号填入到旺财狗 ]]></title>
             <link>https://wcg.ymette.com/union/tb/duijie.html</link>
-            <guid>https://wcg.ymette.com/union/tb/duijie.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/duijie.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="获取到的京东联盟账号填入到旺财狗" tabindex="-1">获取到的京东联盟账号填入到旺财狗 <a class="header-anchor" href="#获取到的京东联盟账号填入到旺财狗" aria-label="Permalink to &quot;获取到的京东联盟账号填入到旺财狗&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6415,7 +6569,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[创建普通推广位 ]]></title>
             <link>https://wcg.ymette.com/union/tb/putongpid.html</link>
-            <guid>https://wcg.ymette.com/union/tb/putongpid.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/putongpid.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="创建普通推广位" tabindex="-1">创建普通推广位 <a class="header-anchor" href="#创建普通推广位" aria-label="Permalink to &quot;创建普通推广位&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6477,7 +6631,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[如何选择适合自己的淘宝转链工具 ]]></title>
             <link>https://wcg.ymette.com/union/tb/tool.html</link>
-            <guid>https://wcg.ymette.com/union/tb/tool.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/tool.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="如何选择适合自己的淘宝转链工具" tabindex="-1">如何选择适合自己的淘宝转链工具 <a class="header-anchor" href="#如何选择适合自己的淘宝转链工具" aria-label="Permalink to &quot;如何选择适合自己的淘宝转链工具&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6521,7 +6675,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[折淘客的对接 ]]></title>
             <link>https://wcg.ymette.com/union/tb/zhetaoke.html</link>
-            <guid>https://wcg.ymette.com/union/tb/zhetaoke.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/zhetaoke.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="折淘客的对接" tabindex="-1">折淘客的对接 <a class="header-anchor" href="#折淘客的对接" aria-label="Permalink to &quot;折淘客的对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6629,7 +6783,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[创建渠道专用推广位 ]]></title>
             <link>https://wcg.ymette.com/union/tb/zhuanyongpid.html</link>
-            <guid>https://wcg.ymette.com/union/tb/zhuanyongpid.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/zhuanyongpid.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="创建渠道专用推广位" tabindex="-1">创建渠道专用推广位 <a class="header-anchor" href="#创建渠道专用推广位" aria-label="Permalink to &quot;创建渠道专用推广位&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6699,7 +6853,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[何为联盟]]></title>
             <link>https://wcg.ymette.com/union/what.html</link>
-            <guid>https://wcg.ymette.com/union/what.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/what.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="联盟是干什么的" tabindex="-1">联盟是干什么的 <a class="header-anchor" href="#联盟是干什么的" aria-label="Permalink to &quot;联盟是干什么的&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6739,7 +6893,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[创建唯享客联盟账号 ]]></title>
             <link>https://wcg.ymette.com/union/wph/account.html</link>
-            <guid>https://wcg.ymette.com/union/wph/account.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/wph/account.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="创建唯享客联盟账号" tabindex="-1">创建唯享客联盟账号 <a class="header-anchor" href="#创建唯享客联盟账号" aria-label="Permalink to &quot;创建唯享客联盟账号&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6789,7 +6943,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[唯品会授权大淘客 ]]></title>
             <link>https://wcg.ymette.com/union/wph/open.html</link>
-            <guid>https://wcg.ymette.com/union/wph/open.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/wph/open.html</guid>
             <pubDate>Sun, 18 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="唯品会授权大淘客" tabindex="-1">唯品会授权大淘客 <a class="header-anchor" href="#唯品会授权大淘客" aria-label="Permalink to &quot;唯品会授权大淘客&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6827,9 +6981,29 @@ appkey和appsecrect，赶紧记录下来吧。
 ]]></content:encoded>
         </item>
         <item>
+            <title><![CDATA[其他框架对接]]></title>
+            <link>https://wcg.ymette.com/robot/wx/others.html</link>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/others.html</guid>
+            <pubDate>Sat, 17 Aug 2024 00:00:00 GMT</pubDate>
+            <description><![CDATA[<h1 id="这不是终章" tabindex="-1">这不是终章 <a class="header-anchor" href="#这不是终章" aria-label="Permalink to &quot;这不是终章&quot;">&ZeroWidthSpace;</a></h1>
+<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
+<br>
+还对接了很多其他机器人框架，比如微信的千寻框架。QQ的go-cq、myqq等框架，但是目前用的人并不多了，这里就不一一再做教程了。
+以后如果有新的好用的机器人框架，我们经过技术对接后，会上架<font color="green">插件中心</font>，并第一时间更新教程，所以本文叫“这不是终章”！</p>
+<img class="VPImage" src="/images/robot/kv/1.png" height="500" width="500" alt="">
+]]></description>
+            <content:encoded><![CDATA[<h1 id="这不是终章" tabindex="-1">这不是终章 <a class="header-anchor" href="#这不是终章" aria-label="Permalink to &quot;这不是终章&quot;">&ZeroWidthSpace;</a></h1>
+<p><strong><font color="red">我们不生产机器人，我们只是机器人使用者</font></strong>
+<br>
+还对接了很多其他机器人框架，比如微信的千寻框架。QQ的go-cq、myqq等框架，但是目前用的人并不多了，这里就不一一再做教程了。
+以后如果有新的好用的机器人框架，我们经过技术对接后，会上架<font color="green">插件中心</font>，并第一时间更新教程，所以本文叫“这不是终章”！</p>
+<img class="VPImage" src="/images/robot/kv/1.png" height="500" width="500" alt="">
+]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[可爱猫框架对接]]></title>
             <link>https://wcg.ymette.com/robot/wx/kam.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/kam.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/kam.html</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="可爱猫框架对接" tabindex="-1">可爱猫框架对接 <a class="header-anchor" href="#可爱猫框架对接" aria-label="Permalink to &quot;可爱猫框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -6925,7 +7099,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[鲲鹏框架对接]]></title>
             <link>https://wcg.ymette.com/robot/wx/kp.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/kp.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/kp.html</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="鲲鹏框架对接" tabindex="-1">鲲鹏框架对接 <a class="header-anchor" href="#鲲鹏框架对接" aria-label="Permalink to &quot;鲲鹏框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -7087,7 +7261,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[酷V框架对接]]></title>
             <link>https://wcg.ymette.com/robot/wx/kv.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/kv.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/kv.html</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="酷v框架对接" tabindex="-1">酷V框架对接 <a class="header-anchor" href="#酷v框架对接" aria-label="Permalink to &quot;酷V框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -7251,7 +7425,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[木牛流马对接]]></title>
             <link>https://wcg.ymette.com/robot/wx/mnlm.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/mnlm.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/mnlm.html</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="木牛流马框架对接" tabindex="-1">木牛流马框架对接 <a class="header-anchor" href="#木牛流马框架对接" aria-label="Permalink to &quot;木牛流马框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -7393,7 +7567,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[西瓜框架对接]]></title>
             <link>https://wcg.ymette.com/robot/wx/xg.html</link>
-            <guid>https://wcg.ymette.com/robot/wx/xg.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/robot/wx/xg.html</guid>
             <pubDate>Fri, 16 Aug 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="西瓜框架对接" tabindex="-1">西瓜框架对接 <a class="header-anchor" href="#西瓜框架对接" aria-label="Permalink to &quot;西瓜框架对接&quot;">&ZeroWidthSpace;</a></h1>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
@@ -7573,7 +7747,7 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[软件预览]]></title>
             <link>https://wcg.ymette.com/soft_pic.html</link>
-            <guid>https://wcg.ymette.com/soft_pic.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/soft_pic.html</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="软件图片" tabindex="-1">软件图片 <a class="header-anchor" href="#软件图片" aria-label="Permalink to &quot;软件图片&quot;">&ZeroWidthSpace;</a></h1>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
@@ -7865,31 +8039,31 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[京东联盟]]></title>
             <link>https://wcg.ymette.com/union/jd/</link>
-            <guid>https://wcg.ymette.com/union/jd/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/jd/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[多多进宝]]></title>
             <link>https://wcg.ymette.com/union/pdd/</link>
-            <guid>https://wcg.ymette.com/union/pdd/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/pdd/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[淘宝联盟]]></title>
             <link>https://wcg.ymette.com/union/tb/</link>
-            <guid>https://wcg.ymette.com/union/tb/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/tb/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[唯品会]]></title>
             <link>https://wcg.ymette.com/union/wph/</link>
-            <guid>https://wcg.ymette.com/union/wph/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/union/wph/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[宝贵建议]]></title>
             <link>https://wcg.ymette.com/update/contributing.html</link>
-            <guid>https://wcg.ymette.com/update/contributing.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/update/contributing.html</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="欢迎提出宝贵的建议" tabindex="-1">欢迎提出宝贵的建议 <a class="header-anchor" href="#欢迎提出宝贵的建议" aria-label="Permalink to &quot;欢迎提出宝贵的建议&quot;">&ZeroWidthSpace;</a></h1>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
@@ -7911,13 +8085,13 @@ appkey和appsecrect，赶紧记录下来吧。
         <item>
             <title><![CDATA[更新日志]]></title>
             <link>https://wcg.ymette.com/update/</link>
-            <guid>https://wcg.ymette.com/update/</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/update/</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[更新日志]]></title>
             <link>https://wcg.ymette.com/update/log.html</link>
-            <guid>https://wcg.ymette.com/update/log.html</guid>
+            <guid isPermaLink="false">https://wcg.ymette.com/update/log.html</guid>
             <pubDate>Mon, 01 Jul 2024 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="更新日志" tabindex="-1">更新日志 <a class="header-anchor" href="#更新日志" aria-label="Permalink to &quot;更新日志&quot;">&ZeroWidthSpace;</a></h1>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
@@ -7926,6 +8100,27 @@ appkey和appsecrect，赶紧记录下来吧。
 软件每次版本更新内容，都会在这里展现。</p>
 </div>
 <p>更新日志</p>
+<h2 id="_2-3-1-2-2026-04-13" tabindex="-1">[2.3.1.2] - 2026/04/13 <a class="header-anchor" href="#_2-3-1-2-2026-04-13" aria-label="Permalink to &quot;[2.3.1.2] - 2026/04/13&quot;">&ZeroWidthSpace;</a></h2>
+<h3 id="_6项-新增" tabindex="-1">6项-新增 <a class="header-anchor" href="#_6项-新增" aria-label="Permalink to &quot;6项-新增&quot;">&ZeroWidthSpace;</a></h3>
+<ul>
+<li>不可返利提示词可以添加多条，商品返利根据不同平台类型，可以添加多条</li>
+<li>礼金话术，同金额话术可以允许添加多条</li>
+<li>飞鱼新增当用户进入咸鱼聊天的时候，触发模拟“添加好友”事件，可用作欢迎语</li>
+<li>云频道采集支持被动接收模式</li>
+<li>支持了腾讯客服接入</li>
+<li>新增了微信官方框架ClawBot</li>
+</ul>
+<h3 id="_4项-改进" tabindex="-1">4项-改进 <a class="header-anchor" href="#_4项-改进" aria-label="Permalink to &quot;4项-改进&quot;">&ZeroWidthSpace;</a></h3>
+<ul>
+<li>礼金生成屏蔽了某个特定的数字</li>
+<li>完善转链，支持多平台内容在同一文案中的转链</li>
+<li>礼金设置需要添加一个京东单次礼金总金额最低下限设置，好像官方接口下调为10元了。</li>
+<li>更新了tg插件及本体，支持图文多发和追加单发</li>
+</ul>
+<h3 id="_1项-修复" tabindex="-1">1项-修复 <a class="header-anchor" href="#_1项-修复" aria-label="Permalink to &quot;1项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<ul>
+<li>需要修复低版本插件导致狗的登录后白屏异常</li>
+</ul>
 <h2 id="_2-3-1-1-2026-01-01" tabindex="-1">[2.3.1.1] - 2026/01/01 <a class="header-anchor" href="#_2-3-1-1-2026-01-01" aria-label="Permalink to &quot;[2.3.1.1] - 2026/01/01&quot;">&ZeroWidthSpace;</a></h2>
 <h3 id="_4项-新增" tabindex="-1">4项-新增 <a class="header-anchor" href="#_4项-新增" aria-label="Permalink to &quot;4项-新增&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
@@ -7940,7 +8135,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>飞鱼客户端将系统事件划分为事件，不再归纳为消息（需要更新飞鱼插件和飞鱼客户端）</li>
 <li>添加机器人模式改动，使用新的分类添加模式</li>
 </ul>
-<h3 id="_1项-修复" tabindex="-1">1项-修复 <a class="header-anchor" href="#_1项-修复" aria-label="Permalink to &quot;1项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>修复当不跟单模式下，礼金使用记录更新失败（导致的用户使用了礼金再次生成时发送的是旧礼金）</li>
 <li>修复淘宝无礼金时，礼金话术失效的问题</li>
@@ -7968,7 +8163,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>支持不同购物平台个性化无返利回复内容</li>
 <li>新增一个swift微信托管框架</li>
 </ul>
-<h3 id="_2项-修复" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复-1" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-1" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>修复了广播界面，获取机器人联系人信息获取不到的情景</li>
 <li>修复了Win端自动更新程序更新异常的问题</li>
@@ -8007,7 +8202,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>修复了酷v框架可能无法跟随艾特所有人的问题</li>
 </ul>
 <h2 id="_2-3-0-1-2025-02-14" tabindex="-1">[2.3.0.1] - 2025/02/14 <a class="header-anchor" href="#_2-3-0-1-2025-02-14" aria-label="Permalink to &quot;[2.3.0.1] - 2025/02/14&quot;">&ZeroWidthSpace;</a></h2>
-<h3 id="_6项-新增" tabindex="-1">6项-新增 <a class="header-anchor" href="#_6项-新增" aria-label="Permalink to &quot;6项-新增&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_6项-新增-1" tabindex="-1">6项-新增 <a class="header-anchor" href="#_6项-新增-1" aria-label="Permalink to &quot;6项-新增&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>App栏目数据源支持多选频道提供数据来源</li>
 <li>新增了可在本地服务端软件-关于中购买短信条数</li>
@@ -8068,7 +8263,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>完善插件基础库，新增插件的朋友圈采集发送留言等基础方法</li>
 <li>云频道稳定性优化</li>
 </ul>
-<h3 id="_2项-修复-1" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-1" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复-2" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-2" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>修复微信中京东小程序转链报异常的问题</li>
 <li>修复场所主提现，京东订单积分倍率的计算错误问题</li>
@@ -8107,7 +8302,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>给返利用户新增性别字段和最后发言字段</li>
 <li>优化：收单用户编辑也可以快速选择收单用户id</li>
 </ul>
-<h3 id="_2项-修复-2" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-2" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复-3" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-3" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>新订单绑定通知时，优化了去掉上级提成，再算本次新增积分</li>
 <li>提现队列页面需要“一键审批”按钮，手动支付完成后，提醒用户：“您的佣金已到账，请查收”</li>
@@ -8124,6 +8319,27 @@ appkey和appsecrect，赶紧记录下来吧。
 软件每次版本更新内容，都会在这里展现。</p>
 </div>
 <p>更新日志</p>
+<h2 id="_2-3-1-2-2026-04-13" tabindex="-1">[2.3.1.2] - 2026/04/13 <a class="header-anchor" href="#_2-3-1-2-2026-04-13" aria-label="Permalink to &quot;[2.3.1.2] - 2026/04/13&quot;">&ZeroWidthSpace;</a></h2>
+<h3 id="_6项-新增" tabindex="-1">6项-新增 <a class="header-anchor" href="#_6项-新增" aria-label="Permalink to &quot;6项-新增&quot;">&ZeroWidthSpace;</a></h3>
+<ul>
+<li>不可返利提示词可以添加多条，商品返利根据不同平台类型，可以添加多条</li>
+<li>礼金话术，同金额话术可以允许添加多条</li>
+<li>飞鱼新增当用户进入咸鱼聊天的时候，触发模拟“添加好友”事件，可用作欢迎语</li>
+<li>云频道采集支持被动接收模式</li>
+<li>支持了腾讯客服接入</li>
+<li>新增了微信官方框架ClawBot</li>
+</ul>
+<h3 id="_4项-改进" tabindex="-1">4项-改进 <a class="header-anchor" href="#_4项-改进" aria-label="Permalink to &quot;4项-改进&quot;">&ZeroWidthSpace;</a></h3>
+<ul>
+<li>礼金生成屏蔽了某个特定的数字</li>
+<li>完善转链，支持多平台内容在同一文案中的转链</li>
+<li>礼金设置需要添加一个京东单次礼金总金额最低下限设置，好像官方接口下调为10元了。</li>
+<li>更新了tg插件及本体，支持图文多发和追加单发</li>
+</ul>
+<h3 id="_1项-修复" tabindex="-1">1项-修复 <a class="header-anchor" href="#_1项-修复" aria-label="Permalink to &quot;1项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<ul>
+<li>需要修复低版本插件导致狗的登录后白屏异常</li>
+</ul>
 <h2 id="_2-3-1-1-2026-01-01" tabindex="-1">[2.3.1.1] - 2026/01/01 <a class="header-anchor" href="#_2-3-1-1-2026-01-01" aria-label="Permalink to &quot;[2.3.1.1] - 2026/01/01&quot;">&ZeroWidthSpace;</a></h2>
 <h3 id="_4项-新增" tabindex="-1">4项-新增 <a class="header-anchor" href="#_4项-新增" aria-label="Permalink to &quot;4项-新增&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
@@ -8138,7 +8354,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>飞鱼客户端将系统事件划分为事件，不再归纳为消息（需要更新飞鱼插件和飞鱼客户端）</li>
 <li>添加机器人模式改动，使用新的分类添加模式</li>
 </ul>
-<h3 id="_1项-修复" tabindex="-1">1项-修复 <a class="header-anchor" href="#_1项-修复" aria-label="Permalink to &quot;1项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>修复当不跟单模式下，礼金使用记录更新失败（导致的用户使用了礼金再次生成时发送的是旧礼金）</li>
 <li>修复淘宝无礼金时，礼金话术失效的问题</li>
@@ -8166,7 +8382,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>支持不同购物平台个性化无返利回复内容</li>
 <li>新增一个swift微信托管框架</li>
 </ul>
-<h3 id="_2项-修复" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复-1" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-1" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>修复了广播界面，获取机器人联系人信息获取不到的情景</li>
 <li>修复了Win端自动更新程序更新异常的问题</li>
@@ -8205,7 +8421,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>修复了酷v框架可能无法跟随艾特所有人的问题</li>
 </ul>
 <h2 id="_2-3-0-1-2025-02-14" tabindex="-1">[2.3.0.1] - 2025/02/14 <a class="header-anchor" href="#_2-3-0-1-2025-02-14" aria-label="Permalink to &quot;[2.3.0.1] - 2025/02/14&quot;">&ZeroWidthSpace;</a></h2>
-<h3 id="_6项-新增" tabindex="-1">6项-新增 <a class="header-anchor" href="#_6项-新增" aria-label="Permalink to &quot;6项-新增&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_6项-新增-1" tabindex="-1">6项-新增 <a class="header-anchor" href="#_6项-新增-1" aria-label="Permalink to &quot;6项-新增&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>App栏目数据源支持多选频道提供数据来源</li>
 <li>新增了可在本地服务端软件-关于中购买短信条数</li>
@@ -8266,7 +8482,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>完善插件基础库，新增插件的朋友圈采集发送留言等基础方法</li>
 <li>云频道稳定性优化</li>
 </ul>
-<h3 id="_2项-修复-1" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-1" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复-2" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-2" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>修复微信中京东小程序转链报异常的问题</li>
 <li>修复场所主提现，京东订单积分倍率的计算错误问题</li>
@@ -8305,7 +8521,7 @@ appkey和appsecrect，赶紧记录下来吧。
 <li>给返利用户新增性别字段和最后发言字段</li>
 <li>优化：收单用户编辑也可以快速选择收单用户id</li>
 </ul>
-<h3 id="_2项-修复-2" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-2" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="_2项-修复-3" tabindex="-1">2项-修复 <a class="header-anchor" href="#_2项-修复-3" aria-label="Permalink to &quot;2项-修复&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>新订单绑定通知时，优化了去掉上级提成，再算本次新增积分</li>
 <li>提现队列页面需要“一键审批”按钮，手动支付完成后，提醒用户：“您的佣金已到账，请查收”</li>
