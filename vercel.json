@@ -1,0 +1,19 @@
+{
+  "rewrites": [
+    {
+      "source": "/image/wx_group_qr_code.png",
+      "destination": "http://home.ymette.com:1688/image/wx_group_qr_code.png"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/image/wx_group_qr_code.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, max-age=0"
+        }
+      ]
+    }
+  ]
+}
