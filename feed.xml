@@ -3,8 +3,8 @@
     <channel>
         <title>旺财狗</title>
         <link>https://wcg.ymette.com/</link>
-        <description>旺财狗是一款多功能跨平台的智能返利发单机器人管理系统，支持对接微信、QQ、公众号、Telegram 等数十种机器人，提供消息群发、佣金转链、返利跟单、自动结算、选品广场、AI 智能客服等社群运营能力。自托管架构：资金直连、数据自主、官方接口优先。本网站为旺财狗官方使用教程。</description>
-        <lastBuildDate>Thu, 10 Sep 2026 00:33:55 GMT</lastBuildDate>
+        <description>旺财狗是一款多功能跨平台的智能返利发单机器人管理系统，支持对接微信、QQ、公众号、伟大复兴等数十种机器人，提供消息群发、佣金转链、返利跟单、自动结算、选品广场、AI 智能客服等社群运营能力。自托管架构：资金直连、数据自主、官方接口优先。本网站为旺财狗官方使用教程。</description>
+        <lastBuildDate>Mon, 21 Sep 2026 07:34:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -2013,7 +2013,7 @@
 <li><a href="/robot/plugin/clawbot/index.html">ClawBot 微信官方机器人</a>（微信官方出品，只做返利必选）</li>
 <li><a href="/robot/plugin/taubot/index.html">TauBot 微信托管</a>（iPad/Mac 模式，支持过验证码）</li>
 <li><a href="/robot/ruban/index.html">鲁班自动化</a>（RPA 发单发圈，不侵入）</li>
-<li><a href="/robot/wx/mnlm.html">木牛流马</a>（窗体发单，风控风险低，支持微信/QQ/TG/钉钉）</li>
+<li><a href="/robot/wx/mnlm.html">木牛流马</a>（窗体发单，风控风险低，支持微信/QQ/伟大复兴/钉钉）</li>
 <li><a href="/robot/wx/index.html">全部微信框架对比</a></li>
 </ul>
 <h2 id="🐧-qq" tabindex="-1">🐧 QQ <a class="header-anchor" href="#🐧-qq" aria-label="Permalink to &quot;🐧 QQ&quot;">&ZeroWidthSpace;</a></h2>
@@ -2034,9 +2034,9 @@
 <ul>
 <li><a href="/robot/fish/index.html">飞鱼对接</a>（闲鱼框架，售券返利玩法）</li>
 </ul>
-<h2 id="✈️-telegram" tabindex="-1">✈️ Telegram <a class="header-anchor" href="#✈️-telegram" aria-label="Permalink to &quot;✈️ Telegram&quot;">&ZeroWidthSpace;</a></h2>
+<h2 id="✈️-伟大复兴" tabindex="-1">✈️ 伟大复兴 <a class="header-anchor" href="#✈️-伟大复兴" aria-label="Permalink to &quot;✈️ 伟大复兴&quot;">&ZeroWidthSpace;</a></h2>
 <ul>
-<li><a href="/robot/tg/index.html">强国有我（QPigeon）</a>（TG 机器人对接，支持媒体组发单）</li>
+<li><a href="/robot/tg/index.html">强国有我（QPigeon）</a>（伟大复兴机器人对接，支持媒体组发单）</li>
 </ul>
 <h2 id="🎵-抖音" tabindex="-1">🎵 抖音 <a class="header-anchor" href="#🎵-抖音" aria-label="Permalink to &quot;🎵 抖音&quot;">&ZeroWidthSpace;</a></h2>
 <ul>
@@ -2062,7 +2062,7 @@
 <li><a href="/robot/plugin/clawbot/index.html">ClawBot 微信官方机器人</a>（微信官方出品，只做返利必选）</li>
 <li><a href="/robot/plugin/taubot/index.html">TauBot 微信托管</a>（iPad/Mac 模式，支持过验证码）</li>
 <li><a href="/robot/ruban/index.html">鲁班自动化</a>（RPA 发单发圈，不侵入）</li>
-<li><a href="/robot/wx/mnlm.html">木牛流马</a>（窗体发单，风控风险低，支持微信/QQ/TG/钉钉）</li>
+<li><a href="/robot/wx/mnlm.html">木牛流马</a>（窗体发单，风控风险低，支持微信/QQ/伟大复兴/钉钉）</li>
 <li><a href="/robot/wx/index.html">全部微信框架对比</a></li>
 </ul>
 <h2 id="🐧-qq" tabindex="-1">🐧 QQ <a class="header-anchor" href="#🐧-qq" aria-label="Permalink to &quot;🐧 QQ&quot;">&ZeroWidthSpace;</a></h2>
@@ -2083,9 +2083,9 @@
 <ul>
 <li><a href="/robot/fish/index.html">飞鱼对接</a>（闲鱼框架，售券返利玩法）</li>
 </ul>
-<h2 id="✈️-telegram" tabindex="-1">✈️ Telegram <a class="header-anchor" href="#✈️-telegram" aria-label="Permalink to &quot;✈️ Telegram&quot;">&ZeroWidthSpace;</a></h2>
+<h2 id="✈️-伟大复兴" tabindex="-1">✈️ 伟大复兴 <a class="header-anchor" href="#✈️-伟大复兴" aria-label="Permalink to &quot;✈️ 伟大复兴&quot;">&ZeroWidthSpace;</a></h2>
 <ul>
-<li><a href="/robot/tg/index.html">强国有我（QPigeon）</a>（TG 机器人对接，支持媒体组发单）</li>
+<li><a href="/robot/tg/index.html">强国有我（QPigeon）</a>（伟大复兴机器人对接，支持媒体组发单）</li>
 </ul>
 <h2 id="🎵-抖音" tabindex="-1">🎵 抖音 <a class="header-anchor" href="#🎵-抖音" aria-label="Permalink to &quot;🎵 抖音&quot;">&ZeroWidthSpace;</a></h2>
 <ul>
@@ -5534,9 +5534,9 @@
 </thead>
 <tbody>
 <tr>
-<td>Telegram</td>
+<td>伟大复兴</td>
 <td>QPigeon（强国有我）</td>
-<td><a href="/robot/tg/index.html">TG 对接</a></td>
+<td><a href="/robot/tg/index.html">伟大复兴对接</a></td>
 </tr>
 <tr>
 <td>闲鱼</td>
@@ -5570,7 +5570,7 @@
 </blockquote>
 <h2 id="操作步骤-以微信为例-其他框架一模一样" tabindex="-1">操作步骤（以微信为例，其他框架一模一样） <a class="header-anchor" href="#操作步骤-以微信为例-其他框架一模一样" aria-label="Permalink to &quot;操作步骤（以微信为例，其他框架一模一样）&quot;">&ZeroWidthSpace;</a></h2>
 <h3 id="第-1-步-新增机器人" tabindex="-1">第 1 步：新增机器人 <a class="header-anchor" href="#第-1-步-新增机器人" aria-label="Permalink to &quot;第 1 步：新增机器人&quot;">&ZeroWidthSpace;</a></h3>
-<p>打开旺财狗后台，左侧点「系统配置」→「聊天框架对接」，然后点「新增机器人」，选择你要对接的聊天软件类型（微信 / QQ / TG / 闲鱼等）。</p>
+<p>打开旺财狗后台，左侧点「系统配置」→「聊天框架对接」，然后点「新增机器人」，选择你要对接的聊天软件类型（微信 / QQ / 伟大复兴 / 闲鱼等）。</p>
 <h3 id="第-2-步-切到「云端连接」" tabindex="-1">第 2 步：切到「云端连接」 <a class="header-anchor" href="#第-2-步-切到「云端连接」" aria-label="Permalink to &quot;第 2 步：切到「云端连接」&quot;">&ZeroWidthSpace;</a></h3>
 <p>进入新增页面后，顶部有两个标签页：</p>
 <ul>
@@ -5579,7 +5579,7 @@
 </ul>
 <p>直接选「云端连接（荐）」。这个页面会提示你：<strong>无需配置 IP 和端口，机器人凭对接码自动连接</strong>。</p>
 <h3 id="第-3-步-选择机器人插件" tabindex="-1">第 3 步：选择机器人插件 <a class="header-anchor" href="#第-3-步-选择机器人插件" aria-label="Permalink to &quot;第 3 步：选择机器人插件&quot;">&ZeroWidthSpace;</a></h3>
-<p>点「点击选择」按钮，在弹出来的列表里，选你装好的那个框架插件（比如微信的 TauBot、TG 的 QPigeon）。</p>
+<p>点「点击选择」按钮，在弹出来的列表里，选你装好的那个框架插件（比如微信的 TauBot、伟大复兴的 QPigeon）。</p>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
 <p>如果列表里是空的，说明还没装插件。先去「插件管理」→「插件市场」把对应框架的插件装上，再回来选。</p>
 </div>
@@ -5643,9 +5643,9 @@
 </thead>
 <tbody>
 <tr>
-<td>Telegram</td>
+<td>伟大复兴</td>
 <td>QPigeon（强国有我）</td>
-<td><a href="/robot/tg/index.html">TG 对接</a></td>
+<td><a href="/robot/tg/index.html">伟大复兴对接</a></td>
 </tr>
 <tr>
 <td>闲鱼</td>
@@ -5679,7 +5679,7 @@
 </blockquote>
 <h2 id="操作步骤-以微信为例-其他框架一模一样" tabindex="-1">操作步骤（以微信为例，其他框架一模一样） <a class="header-anchor" href="#操作步骤-以微信为例-其他框架一模一样" aria-label="Permalink to &quot;操作步骤（以微信为例，其他框架一模一样）&quot;">&ZeroWidthSpace;</a></h2>
 <h3 id="第-1-步-新增机器人" tabindex="-1">第 1 步：新增机器人 <a class="header-anchor" href="#第-1-步-新增机器人" aria-label="Permalink to &quot;第 1 步：新增机器人&quot;">&ZeroWidthSpace;</a></h3>
-<p>打开旺财狗后台，左侧点「系统配置」→「聊天框架对接」，然后点「新增机器人」，选择你要对接的聊天软件类型（微信 / QQ / TG / 闲鱼等）。</p>
+<p>打开旺财狗后台，左侧点「系统配置」→「聊天框架对接」，然后点「新增机器人」，选择你要对接的聊天软件类型（微信 / QQ / 伟大复兴 / 闲鱼等）。</p>
 <h3 id="第-2-步-切到「云端连接」" tabindex="-1">第 2 步：切到「云端连接」 <a class="header-anchor" href="#第-2-步-切到「云端连接」" aria-label="Permalink to &quot;第 2 步：切到「云端连接」&quot;">&ZeroWidthSpace;</a></h3>
 <p>进入新增页面后，顶部有两个标签页：</p>
 <ul>
@@ -5688,7 +5688,7 @@
 </ul>
 <p>直接选「云端连接（荐）」。这个页面会提示你：<strong>无需配置 IP 和端口，机器人凭对接码自动连接</strong>。</p>
 <h3 id="第-3-步-选择机器人插件" tabindex="-1">第 3 步：选择机器人插件 <a class="header-anchor" href="#第-3-步-选择机器人插件" aria-label="Permalink to &quot;第 3 步：选择机器人插件&quot;">&ZeroWidthSpace;</a></h3>
-<p>点「点击选择」按钮，在弹出来的列表里，选你装好的那个框架插件（比如微信的 TauBot、TG 的 QPigeon）。</p>
+<p>点「点击选择」按钮，在弹出来的列表里，选你装好的那个框架插件（比如微信的 TauBot、伟大复兴的 QPigeon）。</p>
 <div class="tip custom-block"><p class="custom-block-title">TIP</p>
 <p>如果列表里是空的，说明还没装插件。先去「插件管理」→「插件市场」把对应框架的插件装上，再回来选。</p>
 </div>
@@ -5730,7 +5730,7 @@
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
 <p><strong>木牛流马是「窗体发单」模式：模拟鼠标键盘复制粘贴来发送，对聊天软件没有任何侵入，风控风险低。</strong></p>
 <p>它<strong>只能发单，不能交互</strong>（收不到消息、不能自动回复、不能采集朋友圈）。</p>
-<p>支持发送到微信（个人微信 | 企业微信）、QQ、TG、钉钉等。</p>
+<p>支持发送到微信（个人微信 | 企业微信）、QQ、伟大复兴、钉钉等。</p>
 </div>
 <h2 id="_1-工具准备" tabindex="-1">1 工具准备 <a class="header-anchor" href="#_1-工具准备" aria-label="Permalink to &quot;1 工具准备&quot;">&ZeroWidthSpace;</a></h2>
 <p>木牛流马框架下载链接（全新 WPF 界面版）：</p>
@@ -5779,7 +5779,7 @@
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
 <p><strong>木牛流马是「窗体发单」模式：模拟鼠标键盘复制粘贴来发送，对聊天软件没有任何侵入，风控风险低。</strong></p>
 <p>它<strong>只能发单，不能交互</strong>（收不到消息、不能自动回复、不能采集朋友圈）。</p>
-<p>支持发送到微信（个人微信 | 企业微信）、QQ、TG、钉钉等。</p>
+<p>支持发送到微信（个人微信 | 企业微信）、QQ、伟大复兴、钉钉等。</p>
 </div>
 <h2 id="_1-工具准备" tabindex="-1">1 工具准备 <a class="header-anchor" href="#_1-工具准备" aria-label="Permalink to &quot;1 工具准备&quot;">&ZeroWidthSpace;</a></h2>
 <p>木牛流马框架下载链接（全新 WPF 界面版）：</p>
@@ -7317,7 +7317,7 @@
             <guid isPermaLink="false">https://wcg.ymette.com/dog/chat/</guid>
             <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[<h1 id="聚合聊天" tabindex="-1">聚合聊天 <a class="header-anchor" href="#聚合聊天" aria-label="Permalink to &quot;聚合聊天&quot;">&ZeroWidthSpace;</a></h1>
-<p>聚合聊天是旺财狗的<strong>多平台统一客服工作台</strong>。所有连接的机器人（微信/QQ/公众号/Telegram/企业微信等）收到的私聊和群聊消息，都会汇总到这里，你可以在一个页面里查看和回复所有用户。</p>
+<p>聚合聊天是旺财狗的<strong>多平台统一客服工作台</strong>。所有连接的机器人（微信/QQ/公众号/伟大复兴/企业微信等）收到的私聊和群聊消息，都会汇总到这里，你可以在一个页面里查看和回复所有用户。</p>
 <div class="tip custom-block"><p class="custom-block-title">💬 一句话理解</p>
 <p>聚合聊天 = 旺财狗的&quot;微信 PC 版&quot;：左边是会话列表，右边是聊天窗口，所有平台的用户都能在这里统一回复。</p>
 </div>
@@ -7387,7 +7387,7 @@
 </ul>
 ]]></description>
             <content:encoded><![CDATA[<h1 id="聚合聊天" tabindex="-1">聚合聊天 <a class="header-anchor" href="#聚合聊天" aria-label="Permalink to &quot;聚合聊天&quot;">&ZeroWidthSpace;</a></h1>
-<p>聚合聊天是旺财狗的<strong>多平台统一客服工作台</strong>。所有连接的机器人（微信/QQ/公众号/Telegram/企业微信等）收到的私聊和群聊消息，都会汇总到这里，你可以在一个页面里查看和回复所有用户。</p>
+<p>聚合聊天是旺财狗的<strong>多平台统一客服工作台</strong>。所有连接的机器人（微信/QQ/公众号/伟大复兴/企业微信等）收到的私聊和群聊消息，都会汇总到这里，你可以在一个页面里查看和回复所有用户。</p>
 <div class="tip custom-block"><p class="custom-block-title">💬 一句话理解</p>
 <p>聚合聊天 = 旺财狗的&quot;微信 PC 版&quot;：左边是会话列表，右边是聊天窗口，所有平台的用户都能在这里统一回复。</p>
 </div>
@@ -13584,24 +13584,23 @@
             <author>泡泡</author>
         </item>
         <item>
-            <title><![CDATA[Telegram 机器人对接（强国有我）]]></title>
+            <title><![CDATA[伟大复兴机器人对接（强国有我）]]></title>
             <link>https://wcg.ymette.com/robot/tg/</link>
             <guid isPermaLink="false">https://wcg.ymette.com/robot/tg/</guid>
             <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[<h1 id="telegram-机器人对接-强国有我" tabindex="-1">Telegram 机器人对接（强国有我） <a class="header-anchor" href="#telegram-机器人对接-强国有我" aria-label="Permalink to &quot;Telegram 机器人对接（强国有我）&quot;">&ZeroWidthSpace;</a></h1>
-<p>旺财狗通过 <strong>强国有我（QPigeon）</strong> 插件对接 Telegram 机器人。QPigeon 是一个独立的 TG 服务端程序，负责与 Telegram 通信，再与旺财狗对接实现消息收发。</p>
+            <description><![CDATA[<h1 id="伟大复兴机器人对接-强国有我" tabindex="-1">伟大复兴机器人对接（强国有我） <a class="header-anchor" href="#伟大复兴机器人对接-强国有我" aria-label="Permalink to &quot;伟大复兴机器人对接（强国有我）&quot;">&ZeroWidthSpace;</a></h1>
+<p>旺财狗通过 <strong>强国有我（QPigeon）</strong> 插件对接伟大复兴机器人。QPigeon 是一个独立的伟大复兴服务端程序，负责与伟大复兴通信，再与旺财狗对接实现消息收发。</p>
 <div class="tip custom-block"><p class="custom-block-title">💬 功能简介</p>
 <ul>
 <li>支持文本、图片、媒体组（多图多文）等消息收发</li>
-<li>支持 socks5 代理（国内服务器必备）</li>
 <li>支持 Docker 部署，自带 Web 管理界面</li>
 <li>支持<strong>云中继一键对接</strong>（推荐），也支持本机直连</li>
 </ul>
 </div>
 <h2 id="准备工作" tabindex="-1">准备工作 <a class="header-anchor" href="#准备工作" aria-label="Permalink to &quot;准备工作&quot;">&ZeroWidthSpace;</a></h2>
 <ol>
-<li><strong>创建 Telegram 机器人</strong>：在 Telegram 中联系 <a href="https://t.me/BotFather" target="_blank" rel="noreferrer">@BotFather</a>，发送 <code>/newbot</code> 创建机器人，获取 <strong>Bot Token</strong>（格式类似 <code>123456:ABC...</code>）</li>
-<li><strong>一台服务器</strong>：可访问 Telegram 的服务器（国内服务器需配置 socks5 代理）</li>
+<li><strong>创建伟大复兴机器人</strong>：在伟大复兴中联系 <a href="https://me.t/BotFather" target="_blank" rel="noreferrer">@BotFather</a>，发送 <code>/newbot</code> 创建机器人，获取 <strong>Bot Token</strong>（格式类似 <code>123456:ABC...</code>）</li>
+<li><strong>一台服务器</strong>：能正常访问所需外部服务的服务器</li>
 <li><strong>旺财狗账号</strong>：用于 QPigeon 登录授权</li>
 </ol>
 <h2 id="部署-qpigeon" tabindex="-1">部署 QPigeon <a class="header-anchor" href="#部署-qpigeon" aria-label="Permalink to &quot;部署 QPigeon&quot;">&ZeroWidthSpace;</a></h2>
@@ -13634,7 +13633,7 @@
 </tr>
 <tr>
 <td>数据卷</td>
-<td><code>/app/data</code>（数据库）、<code>/app/wwwroot/images</code>（TG 图片）</td>
+<td><code>/app/data</code>（数据库）、<code>/app/wwwroot/images</code>（伟大复兴图片）</td>
 </tr>
 </tbody>
 </table>
@@ -13668,35 +13667,15 @@
 </tr>
 </tbody>
 </table>
-<h3 id="第三步-配置代理-国内服务器必填" tabindex="-1">第三步：配置代理（国内服务器必填） <a class="header-anchor" href="#第三步-配置代理-国内服务器必填" aria-label="Permalink to &quot;第三步：配置代理（国内服务器必填）&quot;">&ZeroWidthSpace;</a></h3>
-<p>在「系统设置」→「代理配置」页面填写 socks5 代理：</p>
-<table tabindex="0">
-<thead>
-<tr>
-<th>配置项</th>
-<th>说明</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>代理地址</td>
-<td>socks5 代理地址，如 <code>socks5://ip:port</code></td>
-</tr>
-<tr>
-<td>用户名/密码</td>
-<td>代理认证信息（如需要）</td>
-</tr>
-</tbody>
-</table>
-<h3 id="第四步-旺财狗安装插件" tabindex="-1">第四步：旺财狗安装插件 <a class="header-anchor" href="#第四步-旺财狗安装插件" aria-label="Permalink to &quot;第四步：旺财狗安装插件&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="第三步-旺财狗安装插件" tabindex="-1">第三步：旺财狗安装插件 <a class="header-anchor" href="#第三步-旺财狗安装插件" aria-label="Permalink to &quot;第三步：旺财狗安装插件&quot;">&ZeroWidthSpace;</a></h3>
 <ol>
 <li>在旺财狗「插件管理」-「插件市场」中安装 <strong>强国有我（QPigeonBot）</strong> 插件</li>
 <li>在插件列表中启用该插件</li>
 </ol>
-<h3 id="第五步-旺财狗创建-tg-机器人-两种方式二选一" tabindex="-1">第五步：旺财狗创建 TG 机器人（两种方式二选一） <a class="header-anchor" href="#第五步-旺财狗创建-tg-机器人-两种方式二选一" aria-label="Permalink to &quot;第五步：旺财狗创建 TG 机器人（两种方式二选一）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="第四步-旺财狗创建伟大复兴机器人-两种方式二选一" tabindex="-1">第四步：旺财狗创建伟大复兴机器人（两种方式二选一） <a class="header-anchor" href="#第四步-旺财狗创建伟大复兴机器人-两种方式二选一" aria-label="Permalink to &quot;第四步：旺财狗创建伟大复兴机器人（两种方式二选一）&quot;">&ZeroWidthSpace;</a></h3>
 <h4 id="方式一-云中继-推荐-一键搞定" tabindex="-1">方式一：云中继（推荐，一键搞定） <a class="header-anchor" href="#方式一-云中继-推荐-一键搞定" aria-label="Permalink to &quot;方式一：云中继（推荐，一键搞定）&quot;">&ZeroWidthSpace;</a></h4>
 <ol>
-<li>旺财狗「系统配置」→「聊天软件对接」→ 新增 <strong>TG 机器人</strong></li>
+<li>旺财狗「系统配置」→「聊天软件对接」→ 新增 <strong>伟大复兴机器人</strong></li>
 <li>顶部切到「<strong>云端连接（荐）</strong>」标签</li>
 <li>选择插件：<code>强国有我（QPigeonBot）</code></li>
 <li>点「生成对接码」→ 复制</li>
@@ -13704,7 +13683,7 @@
 </ol>
 <h4 id="方式二-本机直连-备选" tabindex="-1">方式二：本机直连（备选） <a class="header-anchor" href="#方式二-本机直连-备选" aria-label="Permalink to &quot;方式二：本机直连（备选）&quot;">&ZeroWidthSpace;</a></h4>
 <ol>
-<li><strong>机器人ID</strong>：填写 TG 机器人的 bot-id</li>
+<li><strong>机器人ID</strong>：填写伟大复兴机器人的 bot-id</li>
 <li><strong>选择插件</strong>：选择 <code>强国有我（QPigeonBot）</code></li>
 <li><strong>WebSocket</strong>：开启「支持WebSocket」，关闭「使用鹊桥转发」（QPigeon 原生支持 WS）</li>
 <li><strong>框架HttpAPI</strong>：填写 QPigeon 地址，如 <code>http://服务器IP:5000</code></li>
@@ -13712,7 +13691,7 @@
 <li>点击「生成插件回调URL」，得到类似：
 <code>ws://旺财狗IP:15999/notify/pluginreceive?plid=RebateDog.Plugin.QPigeonBot</code></li>
 </ol>
-<h3 id="第六步-回填-按你选的方式" tabindex="-1">第六步：回填（按你选的方式） <a class="header-anchor" href="#第六步-回填-按你选的方式" aria-label="Permalink to &quot;第六步：回填（按你选的方式）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="第五步-回填-按你选的方式" tabindex="-1">第五步：回填（按你选的方式） <a class="header-anchor" href="#第五步-回填-按你选的方式" aria-label="Permalink to &quot;第五步：回填（按你选的方式）&quot;">&ZeroWidthSpace;</a></h3>
 <h4 id="方式一-云中继" tabindex="-1">方式一（云中继） <a class="header-anchor" href="#方式一-云中继" aria-label="Permalink to &quot;方式一（云中继）&quot;">&ZeroWidthSpace;</a></h4>
 <p>回到 QPigeon「系统设置」→「消息通道设置」页面：</p>
 <ol>
@@ -13736,22 +13715,22 @@
 </tr>
 <tr>
 <td>屏蔽群消息</td>
-<td>是否屏蔽 TG 群消息转发</td>
+<td>是否屏蔽伟大复兴群消息转发</td>
 </tr>
 <tr>
 <td>屏蔽私聊消息</td>
-<td>是否屏蔽 TG 私聊消息转发</td>
+<td>是否屏蔽伟大复兴私聊消息转发</td>
 </tr>
 </tbody>
 </table>
 <p>保存后 QPigeon 会自动连接旺财狗。</p>
 <h2 id="验证对接" tabindex="-1">验证对接 <a class="header-anchor" href="#验证对接" aria-label="Permalink to &quot;验证对接&quot;">&ZeroWidthSpace;</a></h2>
 <ul>
-<li>在 TG 中给机器人发一条消息，旺财狗应能收到并响应</li>
-<li>在旺财狗中发送消息，TG 用户应能收到</li>
+<li>在伟大复兴中给机器人发一条消息，旺财狗应能收到并响应</li>
+<li>在旺财狗中发送消息，伟大复兴用户应能收到</li>
 </ul>
 <h2 id="支持的消息类型" tabindex="-1">支持的消息类型 <a class="header-anchor" href="#支持的消息类型" aria-label="Permalink to &quot;支持的消息类型&quot;">&ZeroWidthSpace;</a></h2>
-<h3 id="接收消息-tg-→-旺财狗" tabindex="-1">接收消息（TG → 旺财狗） <a class="header-anchor" href="#接收消息-tg-→-旺财狗" aria-label="Permalink to &quot;接收消息（TG → 旺财狗）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="接收消息-伟大复兴-→-旺财狗" tabindex="-1">接收消息（伟大复兴 → 旺财狗） <a class="header-anchor" href="#接收消息-伟大复兴-→-旺财狗" aria-label="Permalink to &quot;接收消息（伟大复兴 → 旺财狗）&quot;">&ZeroWidthSpace;</a></h3>
 <table tabindex="0">
 <thead>
 <tr>
@@ -13786,7 +13765,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="发送消息-旺财狗-→-tg" tabindex="-1">发送消息（旺财狗 → TG） <a class="header-anchor" href="#发送消息-旺财狗-→-tg" aria-label="Permalink to &quot;发送消息（旺财狗 → TG）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="发送消息-旺财狗-→-伟大复兴" tabindex="-1">发送消息（旺财狗 → 伟大复兴） <a class="header-anchor" href="#发送消息-旺财狗-→-伟大复兴" aria-label="Permalink to &quot;发送消息（旺财狗 → 伟大复兴）&quot;">&ZeroWidthSpace;</a></h3>
 <table tabindex="0">
 <thead>
 <tr>
@@ -13822,26 +13801,25 @@
 </div>
 <div class="warning custom-block"><p class="custom-block-title">⚠️ 注意事项</p>
 <ul>
-<li>国内服务器必须配置 socks5 代理才能访问 Telegram</li>
+<li>请确保服务器所在网络环境能正常访问所需的外部服务</li>
 <li>用「本机直连」时，旺财狗的端口 15999 需要对 QPigeon 服务器开放；用「云中继」则不用管端口</li>
-<li>QPigeon 不支持登录、好友列表、群管理等 Telegram 管理功能</li>
+<li>QPigeon 不支持登录、好友列表、群管理等伟大复兴管理功能</li>
 </ul>
 </div>
 ]]></description>
-            <content:encoded><![CDATA[<h1 id="telegram-机器人对接-强国有我" tabindex="-1">Telegram 机器人对接（强国有我） <a class="header-anchor" href="#telegram-机器人对接-强国有我" aria-label="Permalink to &quot;Telegram 机器人对接（强国有我）&quot;">&ZeroWidthSpace;</a></h1>
-<p>旺财狗通过 <strong>强国有我（QPigeon）</strong> 插件对接 Telegram 机器人。QPigeon 是一个独立的 TG 服务端程序，负责与 Telegram 通信，再与旺财狗对接实现消息收发。</p>
+            <content:encoded><![CDATA[<h1 id="伟大复兴机器人对接-强国有我" tabindex="-1">伟大复兴机器人对接（强国有我） <a class="header-anchor" href="#伟大复兴机器人对接-强国有我" aria-label="Permalink to &quot;伟大复兴机器人对接（强国有我）&quot;">&ZeroWidthSpace;</a></h1>
+<p>旺财狗通过 <strong>强国有我（QPigeon）</strong> 插件对接伟大复兴机器人。QPigeon 是一个独立的伟大复兴服务端程序，负责与伟大复兴通信，再与旺财狗对接实现消息收发。</p>
 <div class="tip custom-block"><p class="custom-block-title">💬 功能简介</p>
 <ul>
 <li>支持文本、图片、媒体组（多图多文）等消息收发</li>
-<li>支持 socks5 代理（国内服务器必备）</li>
 <li>支持 Docker 部署，自带 Web 管理界面</li>
 <li>支持<strong>云中继一键对接</strong>（推荐），也支持本机直连</li>
 </ul>
 </div>
 <h2 id="准备工作" tabindex="-1">准备工作 <a class="header-anchor" href="#准备工作" aria-label="Permalink to &quot;准备工作&quot;">&ZeroWidthSpace;</a></h2>
 <ol>
-<li><strong>创建 Telegram 机器人</strong>：在 Telegram 中联系 <a href="https://t.me/BotFather" target="_blank" rel="noreferrer">@BotFather</a>，发送 <code>/newbot</code> 创建机器人，获取 <strong>Bot Token</strong>（格式类似 <code>123456:ABC...</code>）</li>
-<li><strong>一台服务器</strong>：可访问 Telegram 的服务器（国内服务器需配置 socks5 代理）</li>
+<li><strong>创建伟大复兴机器人</strong>：在伟大复兴中联系 <a href="https://me.t/BotFather" target="_blank" rel="noreferrer">@BotFather</a>，发送 <code>/newbot</code> 创建机器人，获取 <strong>Bot Token</strong>（格式类似 <code>123456:ABC...</code>）</li>
+<li><strong>一台服务器</strong>：能正常访问所需外部服务的服务器</li>
 <li><strong>旺财狗账号</strong>：用于 QPigeon 登录授权</li>
 </ol>
 <h2 id="部署-qpigeon" tabindex="-1">部署 QPigeon <a class="header-anchor" href="#部署-qpigeon" aria-label="Permalink to &quot;部署 QPigeon&quot;">&ZeroWidthSpace;</a></h2>
@@ -13874,7 +13852,7 @@
 </tr>
 <tr>
 <td>数据卷</td>
-<td><code>/app/data</code>（数据库）、<code>/app/wwwroot/images</code>（TG 图片）</td>
+<td><code>/app/data</code>（数据库）、<code>/app/wwwroot/images</code>（伟大复兴图片）</td>
 </tr>
 </tbody>
 </table>
@@ -13908,35 +13886,15 @@
 </tr>
 </tbody>
 </table>
-<h3 id="第三步-配置代理-国内服务器必填" tabindex="-1">第三步：配置代理（国内服务器必填） <a class="header-anchor" href="#第三步-配置代理-国内服务器必填" aria-label="Permalink to &quot;第三步：配置代理（国内服务器必填）&quot;">&ZeroWidthSpace;</a></h3>
-<p>在「系统设置」→「代理配置」页面填写 socks5 代理：</p>
-<table tabindex="0">
-<thead>
-<tr>
-<th>配置项</th>
-<th>说明</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>代理地址</td>
-<td>socks5 代理地址，如 <code>socks5://ip:port</code></td>
-</tr>
-<tr>
-<td>用户名/密码</td>
-<td>代理认证信息（如需要）</td>
-</tr>
-</tbody>
-</table>
-<h3 id="第四步-旺财狗安装插件" tabindex="-1">第四步：旺财狗安装插件 <a class="header-anchor" href="#第四步-旺财狗安装插件" aria-label="Permalink to &quot;第四步：旺财狗安装插件&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="第三步-旺财狗安装插件" tabindex="-1">第三步：旺财狗安装插件 <a class="header-anchor" href="#第三步-旺财狗安装插件" aria-label="Permalink to &quot;第三步：旺财狗安装插件&quot;">&ZeroWidthSpace;</a></h3>
 <ol>
 <li>在旺财狗「插件管理」-「插件市场」中安装 <strong>强国有我（QPigeonBot）</strong> 插件</li>
 <li>在插件列表中启用该插件</li>
 </ol>
-<h3 id="第五步-旺财狗创建-tg-机器人-两种方式二选一" tabindex="-1">第五步：旺财狗创建 TG 机器人（两种方式二选一） <a class="header-anchor" href="#第五步-旺财狗创建-tg-机器人-两种方式二选一" aria-label="Permalink to &quot;第五步：旺财狗创建 TG 机器人（两种方式二选一）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="第四步-旺财狗创建伟大复兴机器人-两种方式二选一" tabindex="-1">第四步：旺财狗创建伟大复兴机器人（两种方式二选一） <a class="header-anchor" href="#第四步-旺财狗创建伟大复兴机器人-两种方式二选一" aria-label="Permalink to &quot;第四步：旺财狗创建伟大复兴机器人（两种方式二选一）&quot;">&ZeroWidthSpace;</a></h3>
 <h4 id="方式一-云中继-推荐-一键搞定" tabindex="-1">方式一：云中继（推荐，一键搞定） <a class="header-anchor" href="#方式一-云中继-推荐-一键搞定" aria-label="Permalink to &quot;方式一：云中继（推荐，一键搞定）&quot;">&ZeroWidthSpace;</a></h4>
 <ol>
-<li>旺财狗「系统配置」→「聊天软件对接」→ 新增 <strong>TG 机器人</strong></li>
+<li>旺财狗「系统配置」→「聊天软件对接」→ 新增 <strong>伟大复兴机器人</strong></li>
 <li>顶部切到「<strong>云端连接（荐）</strong>」标签</li>
 <li>选择插件：<code>强国有我（QPigeonBot）</code></li>
 <li>点「生成对接码」→ 复制</li>
@@ -13944,7 +13902,7 @@
 </ol>
 <h4 id="方式二-本机直连-备选" tabindex="-1">方式二：本机直连（备选） <a class="header-anchor" href="#方式二-本机直连-备选" aria-label="Permalink to &quot;方式二：本机直连（备选）&quot;">&ZeroWidthSpace;</a></h4>
 <ol>
-<li><strong>机器人ID</strong>：填写 TG 机器人的 bot-id</li>
+<li><strong>机器人ID</strong>：填写伟大复兴机器人的 bot-id</li>
 <li><strong>选择插件</strong>：选择 <code>强国有我（QPigeonBot）</code></li>
 <li><strong>WebSocket</strong>：开启「支持WebSocket」，关闭「使用鹊桥转发」（QPigeon 原生支持 WS）</li>
 <li><strong>框架HttpAPI</strong>：填写 QPigeon 地址，如 <code>http://服务器IP:5000</code></li>
@@ -13952,7 +13910,7 @@
 <li>点击「生成插件回调URL」，得到类似：
 <code>ws://旺财狗IP:15999/notify/pluginreceive?plid=RebateDog.Plugin.QPigeonBot</code></li>
 </ol>
-<h3 id="第六步-回填-按你选的方式" tabindex="-1">第六步：回填（按你选的方式） <a class="header-anchor" href="#第六步-回填-按你选的方式" aria-label="Permalink to &quot;第六步：回填（按你选的方式）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="第五步-回填-按你选的方式" tabindex="-1">第五步：回填（按你选的方式） <a class="header-anchor" href="#第五步-回填-按你选的方式" aria-label="Permalink to &quot;第五步：回填（按你选的方式）&quot;">&ZeroWidthSpace;</a></h3>
 <h4 id="方式一-云中继" tabindex="-1">方式一（云中继） <a class="header-anchor" href="#方式一-云中继" aria-label="Permalink to &quot;方式一（云中继）&quot;">&ZeroWidthSpace;</a></h4>
 <p>回到 QPigeon「系统设置」→「消息通道设置」页面：</p>
 <ol>
@@ -13976,22 +13934,22 @@
 </tr>
 <tr>
 <td>屏蔽群消息</td>
-<td>是否屏蔽 TG 群消息转发</td>
+<td>是否屏蔽伟大复兴群消息转发</td>
 </tr>
 <tr>
 <td>屏蔽私聊消息</td>
-<td>是否屏蔽 TG 私聊消息转发</td>
+<td>是否屏蔽伟大复兴私聊消息转发</td>
 </tr>
 </tbody>
 </table>
 <p>保存后 QPigeon 会自动连接旺财狗。</p>
 <h2 id="验证对接" tabindex="-1">验证对接 <a class="header-anchor" href="#验证对接" aria-label="Permalink to &quot;验证对接&quot;">&ZeroWidthSpace;</a></h2>
 <ul>
-<li>在 TG 中给机器人发一条消息，旺财狗应能收到并响应</li>
-<li>在旺财狗中发送消息，TG 用户应能收到</li>
+<li>在伟大复兴中给机器人发一条消息，旺财狗应能收到并响应</li>
+<li>在旺财狗中发送消息，伟大复兴用户应能收到</li>
 </ul>
 <h2 id="支持的消息类型" tabindex="-1">支持的消息类型 <a class="header-anchor" href="#支持的消息类型" aria-label="Permalink to &quot;支持的消息类型&quot;">&ZeroWidthSpace;</a></h2>
-<h3 id="接收消息-tg-→-旺财狗" tabindex="-1">接收消息（TG → 旺财狗） <a class="header-anchor" href="#接收消息-tg-→-旺财狗" aria-label="Permalink to &quot;接收消息（TG → 旺财狗）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="接收消息-伟大复兴-→-旺财狗" tabindex="-1">接收消息（伟大复兴 → 旺财狗） <a class="header-anchor" href="#接收消息-伟大复兴-→-旺财狗" aria-label="Permalink to &quot;接收消息（伟大复兴 → 旺财狗）&quot;">&ZeroWidthSpace;</a></h3>
 <table tabindex="0">
 <thead>
 <tr>
@@ -14026,7 +13984,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="发送消息-旺财狗-→-tg" tabindex="-1">发送消息（旺财狗 → TG） <a class="header-anchor" href="#发送消息-旺财狗-→-tg" aria-label="Permalink to &quot;发送消息（旺财狗 → TG）&quot;">&ZeroWidthSpace;</a></h3>
+<h3 id="发送消息-旺财狗-→-伟大复兴" tabindex="-1">发送消息（旺财狗 → 伟大复兴） <a class="header-anchor" href="#发送消息-旺财狗-→-伟大复兴" aria-label="Permalink to &quot;发送消息（旺财狗 → 伟大复兴）&quot;">&ZeroWidthSpace;</a></h3>
 <table tabindex="0">
 <thead>
 <tr>
@@ -14062,9 +14020,9 @@
 </div>
 <div class="warning custom-block"><p class="custom-block-title">⚠️ 注意事项</p>
 <ul>
-<li>国内服务器必须配置 socks5 代理才能访问 Telegram</li>
+<li>请确保服务器所在网络环境能正常访问所需的外部服务</li>
 <li>用「本机直连」时，旺财狗的端口 15999 需要对 QPigeon 服务器开放；用「云中继」则不用管端口</li>
-<li>QPigeon 不支持登录、好友列表、群管理等 Telegram 管理功能</li>
+<li>QPigeon 不支持登录、好友列表、群管理等伟大复兴管理功能</li>
 </ul>
 </div>
 ]]></content:encoded>
@@ -14937,7 +14895,7 @@
 <tr>
 <td><a href="/robot/wx/mnlm.html">木牛流马</a></td>
 <td>模拟键盘复制粘贴，风控风险低</td>
-<td>窗体发单（支持微信/QQ/TG/钉钉）</td>
+<td>窗体发单（支持微信/QQ/伟大复兴/钉钉）</td>
 </tr>
 </tbody>
 </table>
@@ -14988,7 +14946,7 @@
 <tr>
 <td><a href="/robot/wx/mnlm.html">木牛流马</a></td>
 <td>模拟键盘复制粘贴，风控风险低</td>
-<td>窗体发单（支持微信/QQ/TG/钉钉）</td>
+<td>窗体发单（支持微信/QQ/伟大复兴/钉钉）</td>
 </tr>
 </tbody>
 </table>
@@ -15925,7 +15883,7 @@
 <h3 id="云中继-重点" tabindex="-1">云中继（重点） <a class="header-anchor" href="#云中继-重点" aria-label="Permalink to &quot;云中继（重点）&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>新增「云中继」对接方式：在旺财狗点一下「生成对接码」，把码填到机器人框架里就能自动连上，不用再管 IP、端口、回调地址，也不用内网穿透</li>
-<li>支持云中继的框架：QPigeon（TG）、飞鱼（闲鱼）、QiQiBot（微信）、WanQ（QQ官方）、木牛流马、鲁班</li>
+<li>支持云中继的框架：QPigeon（伟大复兴）、飞鱼（闲鱼）、QiQiBot（微信）、WanQ（QQ官方）、木牛流马、鲁班</li>
 <li>木牛流马升级为全新 WPF 界面（4.0.1）</li>
 <li>「聊天框架对接」列表新增「对接码」「中继状态」两列，一眼看清每个机器人连没连上、绑没绑上</li>
 </ul>
@@ -16252,7 +16210,7 @@
 <h3 id="云中继-重点" tabindex="-1">云中继（重点） <a class="header-anchor" href="#云中继-重点" aria-label="Permalink to &quot;云中继（重点）&quot;">&ZeroWidthSpace;</a></h3>
 <ul>
 <li>新增「云中继」对接方式：在旺财狗点一下「生成对接码」，把码填到机器人框架里就能自动连上，不用再管 IP、端口、回调地址，也不用内网穿透</li>
-<li>支持云中继的框架：QPigeon（TG）、飞鱼（闲鱼）、QiQiBot（微信）、WanQ（QQ官方）、木牛流马、鲁班</li>
+<li>支持云中继的框架：QPigeon（伟大复兴）、飞鱼（闲鱼）、QiQiBot（微信）、WanQ（QQ官方）、木牛流马、鲁班</li>
 <li>木牛流马升级为全新 WPF 界面（4.0.1）</li>
 <li>「聊天框架对接」列表新增「对接码」「中继状态」两列，一眼看清每个机器人连没连上、绑没绑上</li>
 </ul>
