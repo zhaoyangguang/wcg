@@ -4,7 +4,7 @@
         <title>旺财狗</title>
         <link>https://wcg.ymette.com/</link>
         <description>旺财狗是一款多功能跨平台的智能返利发单机器人管理系统，支持对接微信、QQ、公众号、伟大复兴等数十种机器人，提供消息群发、佣金转链、返利跟单、自动结算、选品广场、AI 智能客服等社群运营能力。自托管架构：资金直连、数据自主、官方接口优先。本网站为旺财狗官方使用教程。</description>
-        <lastBuildDate>Mon, 21 Sep 2026 07:34:59 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 27 Oct 2026 00:40:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -11783,27 +11783,25 @@
 <p>旺财狗本身不内置托管微信程序。本教程为使用对接第三方微信托管平台实现！</p>
 <p>TauBot托管微信框架是花粉大佬年终作品。支持IPad、Mac模式登录。支持过验证码，mac模式下不触发人脸识别，支持过mac滑块等功能。</p>
 <p>有windows版本的（网盘下载）， 有docker版本的，自己根据自己的情况选择版本，用法都一模一样。本来是讲docker版本的教程。教程通用。</p>
-<p>该版本的微信框架需要使用mysql数据库作为数据持久化使用，请悉知。</p>
 </div>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
 <p><strong>如果触发了非验证码类型的认证，请切换到mac模式登录，登录可切回pad模式</strong></p>
 <p><strong>首次登录，次日凌晨会自动掉线一次，第二次再次登入就不会再掉了，头三天尽量克制使用</strong></p>
 <p><strong>建议本地搭建，如果非本地搭建大概率会风控或者触发认证。</strong></p>
 <p><strong>登录的微信最好是实名认证过的，要不你懂的。</strong></p>
-<p><strong>强烈建议使用Docker一键部署，都给你弄好了，直接运行就行了，要不然光折腾mysql就很麻烦的</strong></p>
 </div>
 <h2 id="_1-docker容器的搭建" tabindex="-1">1 Docker容器的搭建 <a class="header-anchor" href="#_1-docker容器的搭建" aria-label="Permalink to &quot;1 Docker容器的搭建&quot;">&ZeroWidthSpace;</a></h2>
 <p>准备一台已经安装好Docker的linux主机。</p>
 <p>#拉取taubot镜像</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> pull</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/taubot:latest</span></span></code></pre>
-<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br></div></div><p>#创建文件夹/root/TauBot和/root/mysql_data用来存放数据</p>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br></div></div><p>#创建文件夹/root/TauBot和/root/TauBotPadChatData用来存放数据</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBot</span></span>
-<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/mysql_data</span></span></code></pre>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBotPadChatData</span></span></code></pre>
 <div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><p>#再启动容器</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -d</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --name</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> taubot</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
-<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 5000:5000</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 7006:7006</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 3306:3306</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 5000:5000</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 7006:7006</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBot:/app/data</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
-<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/mysql_data:/var/lib/mysql</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBotPadChatData:/app/PadChat/data</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">  crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/taubot:latest</span></span></code></pre>
 <div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><p>这时候查看docker的日志，如果没有异常提醒，就可以访问管理地址IP+端口号5000访问看看是否正常运行了。</p>
 <p>支持Windows的版本在网盘下载，下载后双击图标即可打开。</p>
@@ -11842,13 +11840,8 @@
 <p>发个“time”指令到你的机器人账号测试下成果吧！如图：</p>
 <p><img src="/images/robot/plugin/swift/7.png" alt="发送指令测试"></p>
 <h2 id="_8-windows安装如何自定义mysql连接" tabindex="-1">8 windows安装如何自定义mysql连接 <a class="header-anchor" href="#_8-windows安装如何自定义mysql连接" aria-label="Permalink to &quot;8 windows安装如何自定义mysql连接&quot;">&ZeroWidthSpace;</a></h2>
-<p><strong>用上面docker安装的请忽略此步骤</strong></p>
-<p>如下图，点开“机器人”-“MySql配置”页面，把你第一步搭建的docker版本的mysql数据库的地址和用户名以及密码填入到下方图片的地方。
-<img src="/images/robot/plugin/taubot/3.png" alt="登录托管微信 2"></p>
-<p>修改完mysql的数据库连接字符串后点击保存并重启核心。核心连接数据库是否成功，可以在左侧的“状态”-“日志”中查看。</p>
 <div class="warning custom-block"><p class="custom-block-title">💬 概括总结</p>
-<p>1.1 搭建mysql数据库容器并运行起来</p>
-<p>1.2 搭建TauBot机器人容器并运行起来</p>
+<p>1.1 搭建TauBot机器人容器并运行起来</p>
 <p>2.购买安装插件并启用</p>
 <p>3.1 在taubot管理页面中配置mysql数据库连接字符串</p>
 <p>3.2 登录被托管的微信</p>
@@ -11865,27 +11858,25 @@
 <p>旺财狗本身不内置托管微信程序。本教程为使用对接第三方微信托管平台实现！</p>
 <p>TauBot托管微信框架是花粉大佬年终作品。支持IPad、Mac模式登录。支持过验证码，mac模式下不触发人脸识别，支持过mac滑块等功能。</p>
 <p>有windows版本的（网盘下载）， 有docker版本的，自己根据自己的情况选择版本，用法都一模一样。本来是讲docker版本的教程。教程通用。</p>
-<p>该版本的微信框架需要使用mysql数据库作为数据持久化使用，请悉知。</p>
 </div>
 <div class="warning custom-block"><p class="custom-block-title">💬 重要提示</p>
 <p><strong>如果触发了非验证码类型的认证，请切换到mac模式登录，登录可切回pad模式</strong></p>
 <p><strong>首次登录，次日凌晨会自动掉线一次，第二次再次登入就不会再掉了，头三天尽量克制使用</strong></p>
 <p><strong>建议本地搭建，如果非本地搭建大概率会风控或者触发认证。</strong></p>
 <p><strong>登录的微信最好是实名认证过的，要不你懂的。</strong></p>
-<p><strong>强烈建议使用Docker一键部署，都给你弄好了，直接运行就行了，要不然光折腾mysql就很麻烦的</strong></p>
 </div>
 <h2 id="_1-docker容器的搭建" tabindex="-1">1 Docker容器的搭建 <a class="header-anchor" href="#_1-docker容器的搭建" aria-label="Permalink to &quot;1 Docker容器的搭建&quot;">&ZeroWidthSpace;</a></h2>
 <p>准备一台已经安装好Docker的linux主机。</p>
 <p>#拉取taubot镜像</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> pull</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/taubot:latest</span></span></code></pre>
-<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br></div></div><p>#创建文件夹/root/TauBot和/root/mysql_data用来存放数据</p>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br></div></div><p>#创建文件夹/root/TauBot和/root/TauBotPadChatData用来存放数据</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBot</span></span>
-<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/mysql_data</span></span></code></pre>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBotPadChatData</span></span></code></pre>
 <div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><p>#再启动容器</p>
 <div class="language-bash vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">bash</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">docker</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> run</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -d</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --name</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> taubot</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
-<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 5000:5000</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 7006:7006</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 3306:3306</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 5000:5000</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> 7006:7006</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBot:/app/data</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
-<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/mysql_data:/var/lib/mysql</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  -v</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> /root/TauBotPadChatData:/app/PadChat/data</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> \</span></span>
 <span class="line"><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">  crpi-5mft5k2asrq5fkut.cn-hangzhou.personal.cr.aliyuncs.com/zhaoyangguang/taubot:latest</span></span></code></pre>
 <div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><p>这时候查看docker的日志，如果没有异常提醒，就可以访问管理地址IP+端口号5000访问看看是否正常运行了。</p>
 <p>支持Windows的版本在网盘下载，下载后双击图标即可打开。</p>
@@ -11924,13 +11915,8 @@
 <p>发个“time”指令到你的机器人账号测试下成果吧！如图：</p>
 <p><img src="/images/robot/plugin/swift/7.png" alt="发送指令测试"></p>
 <h2 id="_8-windows安装如何自定义mysql连接" tabindex="-1">8 windows安装如何自定义mysql连接 <a class="header-anchor" href="#_8-windows安装如何自定义mysql连接" aria-label="Permalink to &quot;8 windows安装如何自定义mysql连接&quot;">&ZeroWidthSpace;</a></h2>
-<p><strong>用上面docker安装的请忽略此步骤</strong></p>
-<p>如下图，点开“机器人”-“MySql配置”页面，把你第一步搭建的docker版本的mysql数据库的地址和用户名以及密码填入到下方图片的地方。
-<img src="/images/robot/plugin/taubot/3.png" alt="登录托管微信 2"></p>
-<p>修改完mysql的数据库连接字符串后点击保存并重启核心。核心连接数据库是否成功，可以在左侧的“状态”-“日志”中查看。</p>
 <div class="warning custom-block"><p class="custom-block-title">💬 概括总结</p>
-<p>1.1 搭建mysql数据库容器并运行起来</p>
-<p>1.2 搭建TauBot机器人容器并运行起来</p>
+<p>1.1 搭建TauBot机器人容器并运行起来</p>
 <p>2.购买安装插件并启用</p>
 <p>3.1 在taubot管理页面中配置mysql数据库连接字符串</p>
 <p>3.2 登录被托管的微信</p>
@@ -13140,6 +13126,44 @@
 <h2 id="_6-发送指令测试" tabindex="-1">6 发送指令测试 <a class="header-anchor" href="#_6-发送指令测试" aria-label="Permalink to &quot;6 发送指令测试&quot;">&ZeroWidthSpace;</a></h2>
 <p>发个“time”指令到你的机器人账号测试下成果吧！如图：</p>
 <p><img src="/images/robot/plugin/swift/7.png" alt="发送指令测试"></p>
+<h2 id="_7-扫码页面参数-bot-add" tabindex="-1">7 扫码页面参数（/Bot/Add） <a class="header-anchor" href="#_7-扫码页面参数-bot-add" aria-label="Permalink to &quot;7 扫码页面参数（/Bot/Add）&quot;">&ZeroWidthSpace;</a></h2>
+<p>托管部署后，扫码登录页面支持通过 URL 传参自定义：</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>参数</th>
+<th>必填</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td>否</td>
+<td>页面主标题，默认「智能购物机器人」</td>
+</tr>
+<tr>
+<td><code>desc</code></td>
+<td>否</td>
+<td>页面描述文案，默认「请使用微信扫描二维码使用」</td>
+</tr>
+<tr>
+<td><code>nick_name</code></td>
+<td>否</td>
+<td>昵称备注（2026-10-17 新增）。<strong>传入该参数（含空值）直接出二维码</strong>；<strong>不传则页面先让用户输入昵称、提交后再出码</strong>。用户扫码绑定成功后，此昵称写入该账号的「用户昵称」，展示在机器人托管页列表，便于识别归属；留空则不留昵称，绑定后仍可在托管页手动「设置昵称」</td>
+</tr>
+</tbody>
+</table>
+<p>示例：</p>
+<div class="language-text vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">text</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span>http://127.0.0.1:5000/Bot/Add?title=XX返利机器人&#x26;desc=请使用微信扫描二维码&#x26;nick_name=张三</span></span></code></pre>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br></div></div><div class="tip custom-block"><p class="custom-block-title">说明</p>
+<ul>
+<li>一个二维码只被一个微信扫（扫完即绑定），<code>nick_name</code> 按二维码预设，语义天然正确；</li>
+<li>同一微信重复扫码走「已绑定复用凭证」，不会重复建记录，也不会覆盖已设置的昵称；</li>
+<li>昵称仅为托管页的后台备注，不参与消息转发；</li>
+<li>管理端「机器人托管 → 新建机器人」弹窗同样支持出码前预设昵称，与此页面同一机制。</li>
+</ul>
+</div>
 <div class="warning custom-block"><p class="custom-block-title">💬 概括总结</p>
 <p>1.2 搭建ClawBot机器人并运行起来</p>
 <p>2.购买安装插件并启用</p>
@@ -13210,6 +13234,44 @@
 <h2 id="_6-发送指令测试" tabindex="-1">6 发送指令测试 <a class="header-anchor" href="#_6-发送指令测试" aria-label="Permalink to &quot;6 发送指令测试&quot;">&ZeroWidthSpace;</a></h2>
 <p>发个“time”指令到你的机器人账号测试下成果吧！如图：</p>
 <p><img src="/images/robot/plugin/swift/7.png" alt="发送指令测试"></p>
+<h2 id="_7-扫码页面参数-bot-add" tabindex="-1">7 扫码页面参数（/Bot/Add） <a class="header-anchor" href="#_7-扫码页面参数-bot-add" aria-label="Permalink to &quot;7 扫码页面参数（/Bot/Add）&quot;">&ZeroWidthSpace;</a></h2>
+<p>托管部署后，扫码登录页面支持通过 URL 传参自定义：</p>
+<table tabindex="0">
+<thead>
+<tr>
+<th>参数</th>
+<th>必填</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td>否</td>
+<td>页面主标题，默认「智能购物机器人」</td>
+</tr>
+<tr>
+<td><code>desc</code></td>
+<td>否</td>
+<td>页面描述文案，默认「请使用微信扫描二维码使用」</td>
+</tr>
+<tr>
+<td><code>nick_name</code></td>
+<td>否</td>
+<td>昵称备注（2026-10-17 新增）。<strong>传入该参数（含空值）直接出二维码</strong>；<strong>不传则页面先让用户输入昵称、提交后再出码</strong>。用户扫码绑定成功后，此昵称写入该账号的「用户昵称」，展示在机器人托管页列表，便于识别归属；留空则不留昵称，绑定后仍可在托管页手动「设置昵称」</td>
+</tr>
+</tbody>
+</table>
+<p>示例：</p>
+<div class="language-text vp-adaptive-theme line-numbers-mode"><button title="Copy Code" class="copy"></button><span class="lang">text</span><pre class="shiki shiki-themes github-light github-dark vp-code" tabindex="0" v-pre=""><code><span class="line"><span>http://127.0.0.1:5000/Bot/Add?title=XX返利机器人&#x26;desc=请使用微信扫描二维码&#x26;nick_name=张三</span></span></code></pre>
+<div class="line-numbers-wrapper" aria-hidden="true"><span class="line-number">1</span><br></div></div><div class="tip custom-block"><p class="custom-block-title">说明</p>
+<ul>
+<li>一个二维码只被一个微信扫（扫完即绑定），<code>nick_name</code> 按二维码预设，语义天然正确；</li>
+<li>同一微信重复扫码走「已绑定复用凭证」，不会重复建记录，也不会覆盖已设置的昵称；</li>
+<li>昵称仅为托管页的后台备注，不参与消息转发；</li>
+<li>管理端「机器人托管 → 新建机器人」弹窗同样支持出码前预设昵称，与此页面同一机制。</li>
+</ul>
+</div>
 <div class="warning custom-block"><p class="custom-block-title">💬 概括总结</p>
 <p>1.2 搭建ClawBot机器人并运行起来</p>
 <p>2.购买安装插件并启用</p>
